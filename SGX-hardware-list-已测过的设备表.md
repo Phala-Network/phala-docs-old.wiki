@@ -24,7 +24,7 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | MSI | Z370-A PRO | Bios update required | - | [see Issue 56](https://github.com/ayeks/SGX-hardware/issues/56) | 28 Dec 2018 |
 | ASRock | Z390 Pro 4 | BIOS | 4.3 | [see Issue 64](https://github.com/ayeks/SGX-hardware/issues/64) | 16 Sep 2019 |
 
-## Notebooks （笔记本主板）
+## Notebooks （笔记本）
 
 | Vendor（供应商） | Model（型号） | Driver Type（驱动类型） | Version（版本） | Source（来源） | Release Date（发布日期） | Reporter ID | 
 |--------------|-------|-------------|---------|--------------|--------|----|
@@ -35,7 +35,7 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | HP | HP ENVY x360 Convertible | Chipset | 1.0.26805.1389 REV: A PASS: 5 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72316.html) | 04 Sep 2015 |
 | HP | HP Spectre x2 Detachable Ultrabook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 9 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72501-73000/sp72989.html) | 02 Oct 2015 |
 
-## Prebuilt with out-of-box support 
+## Prebuilt with out-of-box support (即开即用品牌机)
 
 | Device | Vendor | Model |  Source | Date | Confirmed | Reporter ID|
 |--------|--------|-------|---------|------|-----------|---------|

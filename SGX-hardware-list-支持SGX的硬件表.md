@@ -1,8 +1,11 @@
 This is a list of hardware which supports Intel SGX - Software Guard Extensions. Originally forked from [ayeks/SGX-hardware](https://github.com/ayeks/SGX-hardware).
+这是一份支持Intel SGX的硬件的列表。 
 
 ## CPU
 
 Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has SGX support. Please use the [ark.intel.com](https://ark.intel.com) database to list all Intel CPUs that have the SGX feature.
+除高端Xeon CPU外，几乎所有第6代及以后的Intel CPU都支持SGX。 可以使用[ark.intel.com]（https://ark.intel.com）数据库列出所有具有SGX功能的Intel CPU。
+
 
 ## Mainboards
 

@@ -61,5 +61,5 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | Server | Dell | PowerEdge R230, BIOS [2.4.3](https://www.dell.com/support/home/us/en/19/drivers/driversdetails?driverId=WDY2P) or later | mail | 23 Feb 2018 | Dell R230, CPU Xeon 1270 v6, BIOS v2.4.3 and BIOS v2.5.0 |
 | Mini PC | Intel NUC Kit | NUC7i5BNH | [see Issue 67](https://github.com/ayeks/SGX-hardware/issues/67) | 9 Oct 2019 | NUC7i5BNH with I5-7260U |
 | Mini PC | Intel NUC Kit | NUC7CJYH, NUC7PJYH | [Issue 48](https://github.com/ayeks/SGX-hardware/issues/48) | 4 Apr 2019 | [NUC7CJYH](https://github.com/ayeks/SGX-hardware/issues/48) |
-| PC | LENOVO | YangTian M4601c | 90E6000KCD | - | - |15 MAR 2020 | A&C_Nz辉 |
+| PC | LENOVO | YangTian M4601c | 90E6000KCD | - |15 MAR 2020 | A&C_Nz辉 |
 | Mini PC | Intel NUC Kit | NUC8i5BEH | - | 15 MAR 2020 | NUC8i5BEH with I5-8259U | 挨揍舒服斯基 |

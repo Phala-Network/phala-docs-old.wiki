@@ -21,6 +21,8 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | MAXSUN | MS-EARTHSHAKER H310M-VH | - | - | [see Issue 54 about the outdated BIOS!](https://github.com/ayeks/SGX-hardware/issues/54) | 10 Oct 2018 |
 | MSI | Z370-A PRO | Bios update required | - | [see Issue 56](https://github.com/ayeks/SGX-hardware/issues/56) | 28 Dec 2018 |
 | ASRock | Z390 Pro 4 | BIOS | 4.3 | [see Issue 64](https://github.com/ayeks/SGX-hardware/issues/64) | 16 Sep 2019 |
+| Gigabyte | Gigabyte | - | - | - |15 MAR 2020 | 朱国民 |
+
 
 ## Notebooks 
 

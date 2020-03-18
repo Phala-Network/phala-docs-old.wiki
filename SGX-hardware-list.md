@@ -1,17 +1,15 @@
 This is a list of hardware which supports Intel SGX - Software Guard Extensions. Originally forked from [ayeks/SGX-hardware](https://github.com/ayeks/SGX-hardware).
-这是一份支持Intel SGX的硬件的列表。 
 
 ## CPU
 
 Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has SGX support. Please use the [ark.intel.com](https://ark.intel.com) database to list all Intel CPUs that have the SGX feature.
-除高端Xeon CPU外，几乎所有第6代及以后的Intel CPU都支持SGX。
 
 
-## Mainboards（主板）
+## Mainboards
 
-### Desktop Mainboards （台式机主板）
+### Desktop Mainboards 
 
-| Vendor（供应商） | Model（型号） | Driver Type（驱动类型） | Version（版本） | Source（来源） | Release Date（发布日期） | Reporter ID | 
+| Vendor| Model| Driver Type| Version| Source | Release Date| Reporter ID | 
 |--------|-------|-------------|---------|--------|--------------|---------|
 | ASRock | E3V5 WS | BIOS | 7.10 | [see Issue 13](https://github.com/ayeks/SGX-hardware/issues/13) | 03 Feb 2017 |
 | ASRock | Z270 Extreme 4 | - | - | [see Issue 15](https://github.com/ayeks/SGX-hardware/issues/15) | 2017 |
@@ -24,9 +22,9 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | MSI | Z370-A PRO | Bios update required | - | [see Issue 56](https://github.com/ayeks/SGX-hardware/issues/56) | 28 Dec 2018 |
 | ASRock | Z390 Pro 4 | BIOS | 4.3 | [see Issue 64](https://github.com/ayeks/SGX-hardware/issues/64) | 16 Sep 2019 |
 
-## Notebooks （笔记本）
+## Notebooks 
 
-| Vendor（供应商） | Model（型号） | Driver Type（驱动类型） | Version（版本） | Source（来源） | Release Date（发布日期） | Reporter ID | 
+| Vendor | Model| Driver Type | Version| Source| Release Date| Reporter ID | 
 |--------------|-------|-------------|---------|--------------|--------|----|
 | Dell  | Inspiron 11 i3153, Inspiron 11 i3158, Inspiron 13 i7353, Inspiron 13 i7359, Inspiron 15 i7568 | Chipset Driver   | 1.0.26920. 1393, A00  | dell.com | 10 Sep 2015 |
 | Dell | Inspiron 15 7000 Series 7559 | BIOS | 1.0.3 | [dell.com](http://www.dell.com/support/home/us/en/19/Drivers/DriversDetails?driverId=3FWTM) | 09 Oct 2015 |
@@ -35,7 +33,7 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | HP | HP ENVY x360 Convertible | Chipset | 1.0.26805.1389 REV: A PASS: 5 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72316.html) | 04 Sep 2015 |
 | HP | HP Spectre x2 Detachable Ultrabook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 9 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72501-73000/sp72989.html) | 02 Oct 2015 |
 
-## Prebuilt with out-of-box support (即开即用品牌机)
+## Prebuilt with out-of-box support 
 
 | Device | Vendor | Model |  Source | Date | Confirmed | Reporter ID|
 |--------|--------|-------|---------|------|-----------|---------|

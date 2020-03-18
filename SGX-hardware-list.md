@@ -18,11 +18,13 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | Gigabyte | GA-Z270MX-Gaming 5 | BIOS | F3 | [see Issue 20](https://github.com/ayeks/SGX-hardware/issues/20) | 4 May 2017 |
 | Gigabyte | Z370 AORUS Ultra Gaming (rev. 1.0) | BIOS | - | [see Issue 33](https://github.com/ayeks/SGX-hardware/issues/20) | 30 Nov 2017 |
 | Gigabyte | Z370 AORUS Ultra Gaming (rev. 2.0) | BIOS | F4 | [see Issue 53](https://github.com/ayeks/SGX-hardware/issues/53) | 1 Oct 2018 |
-| MAXSUN | MS-EARTHSHAKER H310M-VH | - | - | [see Issue 54 about the outdated BIOS!](https://github.com/ayeks/SGX-hardware/issues/54) | 10 Oct 2018 |
 | MSI | Z370-A PRO | Bios update required | - | [see Issue 56](https://github.com/ayeks/SGX-hardware/issues/56) | 28 Dec 2018 |
 | ASRock | Z390 Pro 4 | BIOS | 4.3 | [see Issue 64](https://github.com/ayeks/SGX-hardware/issues/64) | 16 Sep 2019 |
-| Gigabyte | Gigabyte | - | - | - |15 MAR 2020 | 朱国民 |
-
+| Gigabyte | Z170-Wind-CF | - | - | - |15 MAR 2020 | 朱国民 |
+| MSI | B250M G1 GAMER(MS-7A74)1 | - | - | - |16 MAR 2020 | 唐人 |
+| ASUSTek | PRIME Z370-P II Rev X.0x | - | - | - |14 MAR 2020 | 兰陵萧客 |
+| ASUSTek | B250M-KYLIN	Rev X.0x | - | - | - |15 MAR 2020 | 白卷卷 |
+| ASUSTek | EX-B150M-V Rev X.0x | - | - | - |15 MAR 2020 | 孙家小猫 |
 
 ## Notebooks 
 
@@ -34,7 +36,8 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | HP | ENVY 15 Notebook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 4 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72491.html) | 17 Aug 2015 |
 | HP | HP ENVY x360 Convertible | Chipset | 1.0.26805.1389 REV: A PASS: 5 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72316.html) | 04 Sep 2015 |
 | HP | HP Spectre x2 Detachable Ultrabook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 9 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72501-73000/sp72989.html) | 02 Oct 2015 |
-
+| LENOVO | ThinkPad T470p | 20J6A017CD | - | - |15 MAR 2020 | Randall吃葡萄皮不吐葡萄 |
+| Xiaomi | TIMI | TM-1607  | - | - |15 MAR 2020 | Plaha.Network |
 ## Prebuilt with out-of-box support 
 
 | Device | Vendor | Model |  Source | Date | Confirmed | Reporter ID|
@@ -58,4 +61,5 @@ Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has 
 | Server | Dell | PowerEdge R230, BIOS [2.4.3](https://www.dell.com/support/home/us/en/19/drivers/driversdetails?driverId=WDY2P) or later | mail | 23 Feb 2018 | Dell R230, CPU Xeon 1270 v6, BIOS v2.4.3 and BIOS v2.5.0 |
 | Mini PC | Intel NUC Kit | NUC7i5BNH | [see Issue 67](https://github.com/ayeks/SGX-hardware/issues/67) | 9 Oct 2019 | NUC7i5BNH with I5-7260U |
 | Mini PC | Intel NUC Kit | NUC7CJYH, NUC7PJYH | [Issue 48](https://github.com/ayeks/SGX-hardware/issues/48) | 4 Apr 2019 | [NUC7CJYH](https://github.com/ayeks/SGX-hardware/issues/48) |
-
+| PC | LENOVO | YangTian M4601c | 90E6000KCD | - | - |15 MAR 2020 | A&C_Nz辉 |
+| Mini PC | Intel NUC Kit | NUC8i5BEH | - | 15 MAR 2020 | NUC8i5BEH with I5-8259U | 挨揍舒服斯基 |

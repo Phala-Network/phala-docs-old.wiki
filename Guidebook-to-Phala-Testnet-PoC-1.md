@@ -1,5 +1,3 @@
-# Guidebook to Phala Testnet PoC-1
-
 ## 1. Roadmap of Phala Testnet
 Phala is **the 1st confidential smart contract platform** based on Substrate. We dedicate ourselves to be the next-generation privacy protection mechanism and the most powerful infrastructure providing confidentility-preserving services for all blockchains. 
 

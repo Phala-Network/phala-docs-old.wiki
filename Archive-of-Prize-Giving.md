@@ -1,4 +1,4 @@
-- [International Events]（#international-events）
+- [International Events](#international-events)
 - [中文活动](#中文活动)
 
 ## International Events

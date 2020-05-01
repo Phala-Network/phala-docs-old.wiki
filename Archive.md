@@ -2,7 +2,76 @@
 - [中文活动](#中文活动)
 
 ## International Events
+- [Web3 Builders Giveaway](#web3-builders-giveaway)
+- [Sky.io Web3 Builders Airdrop](#sky.io-airdrop)
 - [Testnet PoC-1 Bounty](#testnet-poc-1-bounty)
+
+### Web3 Builders Giveaway
+
+| Twitter user ID:              | ETH address:                          |
+|------------------------------------|--------------------------------------------|
+| @crypto\_run                       | 0xF79ECde507DAf989f4a49865b9ab670f6C194525 |
+| @wofytn                            | 0xF953527e8ec10AacE428887Be84B5B7f7b771F51 |
+| @IvanSmirnovPIRS                   | 0x9B85516e4b4c59797af970801b3A13D66f910e37 |
+| @Bram\_cryptox                     | 0xDa98406F2Ce491Fe75543654742301101dB4bb09 |
+| https://twitter\.com/barnney\_kaya | 0x12a19A4A0CA653e351f05027fBf3304F1d851BeD |
+| @Central\_airdrop                  | 0x6bb1f13807842078376Eb229e1833C27f9eD9016 |
+| https://twitter\.com/S1PSN         | 0x029D548A780F4Fc9878cbA8b3093D2B0eCAD2af5 |
+| @one\_link1                        | 0xB971FC3A7CAf2AB134ee5Ba72d21D7A57f9AEd1d |
+| @LilySOH6                          | 0x20950B94649930d8FBbD5058CdbF53cA8C3868d2 |
+| @parashar0404                      | 0xD22b260b08cA894ceA49512320bf5293b6476EE3 |
+| @2Million8                         | 0xd76bA9522FE34F7bF03b7DF91338FB73FCEF91aC |
+| @Sabibil3                          | 0x006B8d161915006D02e27Af11351f3e992baDF00 |
+| @soh\_aline                        | 0x9b303b3cd591e87541eFF7Ed53aac588016162F0 |
+| @inve\_dan                         | 0xb655923f377f54a3Ce920CA1Cb79caEf6Bf87693 |
+| @blockchainMNATI                   | 0x5F0b1301c7572FA1Bc66dA0e10D015d2b5cF8dBE |
+| @Dinaasriani1                      | 0x76A38A592189Af60Af6A7C671715cF64D625929e |
+| @AirdropHunter86                   | 0x76597c11187c29113E585a068F0246CC8249Fb13 |
+| @AlfiEy\_sulLiVan                  | 0x68B695eA410d6df137813D80BA8aCD44EA0da047 |
+| @dhani7x                           | 0x3951C5331216B4bcCf2aFaB7ae35F5347E7777ae |
+| @vanruzzel07                       | 0x8b699388DeA266d22B958f5C8d8A36a94d108008 |
+| @Luckylxz                          | 0x76C3B2695083ac2D1CA85920698Fd5C28c1bFE38 |
+| @herra\_herrmawan                  | 0xaaA786E3505EB5fa427216C5C2cDd905aE6ce4F7 |
+| @erfanmaulida                      | 0x400E2B1817d020094d090FEaff754fC49058B173 |
+| @njet111                           | 0x7EF782CE49C0adfB5916b7af1D7260ca866dec85 |
+| goleb571                           | 0x4902Ff9A9e8Fca65917E24e8E646f255103fc403 |
+| @TranNgu49250824                   | 0x7e8A79fce8A86F33b2bBaAC95aD380AE3611c497 |
+| @TruongTuanAnh5                    | 0x793491fe4A7b25EEE0065e484A52C7A0dfd8C0d9 |
+| @Ramadha52311768                   | 0x5D570B38b2c2A5aAd0230DC67e26BeB1F0312595 |
+| @imolddaddy                        | 0xF22b286fdA7369255376742f360fFCEE4e1FBD42 |
+| @YPapko                            | 0x8396a105BFEdf04930FD0AbFB824f3a0A14DB9c5 |
+| @jordyjosedepaz                    | 0x0B2cCD9De0FF3D8C1d2e49ce9e952f1fD80De5cC |
+| @nestlehuman                       | 0x60A48F1C1A5614a32a486fc36808983d0A19737F |
+| @Rafiyudfdin0                      | 0xd3fE30a9DFdeeB94F849fb6CFC294683C247e6F6 |
+| lookfei                            | 0x08fFf51caAc01795F1664528584D0cB08867C941 |
+| lookfei                            | 0x08fFf51caAc01795F1664528584D0cB08867C941 |
+| @brownkeller2                      | 0xF83acd92A8c2fe89199389c41E784b7C84E468bC |
+| @CuartelonMay                      | 0x2311897e236E80D412182719d18cC7C217837701 |
+| vinodmavuduru                      | 0xFa98ECAA15Ed7e526c8F132537F7A81C4822685e |
+| @yongthanyee01                     | 0x57A3E7088651B237Cd363d7025554A63D47fC21F |
+| @yongthanyee01                     | 0x57A3E7088651B237Cd363d7025554A63D47fC21F |
+| @sudschem88                        | 0x378A422715F82132491B107b6acB01Be26D089dE |
+| @carvmalt                          | 0xF83acd92A8c2fe89199389c41E784b7C84E468bC |
+| @carvmalt                          | 0xF83acd92A8c2fe89199389c41E784b7C84E468bC |
+| @MataAndrean                       | 0xdd907832A2A36654E09F4A20A7F1cDAAe456b479 |
+| @airdropnest                       | 0xd5b7D23fcF02fEe2998b2950146B4dB0475BdfC8 |
+| @tatiandriani8                     | 0xBAC6515aD144ff10e97D892ba426091bC0F6cb9F |
+| @Sarinugraha5                      | 0x6Ca6147FE3Cf1b656CD304de59f907d3d89AD657 |
+| chadcol94811130                    | 0xaB095e03522751aF496D68FDDFe10bdEf1185760 |
+| @megan12217                        | 0x534723a6260B23DD2Fd1B2f0F7b1a7F337D9a12b |
+| @BigOne6688                        | 0x2FDefBDfE54A089B1bE25702d7788E50495292e8 |
+
+
+
+### Sky.io Airdrop
+
+| User ID on Telegram | Your ETH address:                          | Prize |
+|---------------------|--------------------------------------------|---| 
+| @Bougenvil22        | 0xB5B1b8b5aad7685fa74c3fE842D24451E1acF44F | 10PHA |
+| @goleb09            | 0x4902Ff9A9e8Fca65917E24e8E646f255103fc403 | 10PHA |
+| @kadal112           | 0x7EF782CE49C0adfB5916b7af1D7260ca866dec85 | 10PHA |
+| @Kris242            | 0x731707BE9CAD58E7C8bb55DDF1886227892Cc788 | 10PHA |
+
 
 ### Testnet PoC-1 Bounty
 #### Bounty 1
@@ -150,13 +219,11 @@
 | Иван Смирнов  | 5     | 10   | 5              | 0x9B85516e4b4c59797af970801b3A13D66f910e37 |
 | R\.Z\.A\.     | 4     | 11   | 5              | 0x8DeD0cCB44415400d6a5A1B2AB8e7b192495ceeB |
 | tingting      | 3     | 12   | 5              | 0x471862fc58e7cF2346C2A2929899b0184d40e279 |
-| Farid         | 3     | 13   | 5              |                                            |
 | wangjie       |       | 14   | 5              | 0x17e35b700e6d014D9cC4cc093D6eFF6e66D9F117 |
 | zhoushucao    |       | 15   | 5              | 0xB85e756F8A1759DFBD4Ae3A7c9cD1279477CEBb0 |
 | banlizhu      |       | 16   | 5              | 0xB06cc3119b88A7709183A13Ac992123c279eD744 |
 | zhinian       |       | 17   | 5              | 0xa150bec1ca31522f50c08333fa3f2adda4be5b22 |
 | Mr\.Tian℡     |       | 18   | 5              | 0x634e34689341223381135Df845D3996A32B6B10C |
-| grow          |       | 19   | 5              |                                            |
 | \-€tuan       |       | 20   | 5              | 0x839d6e4B35aC32cE9AE3A34a1fdcC382008f7fe9 |
 | TROY\.M       |       | 21   | 5              | 0xD8533d518b4a70d8f8A591cA34797d3cce5e1aff |
 | lujun         |       | 22   | 5              | 0x45339F3ae825bF2FB356D495D2688506F05517b3 |
@@ -188,7 +255,7 @@ Ended on March.26th
 | Banlizhu                  | 12 |
 | kentd168             | 12 |
 | 15168001103          | 12 |
-| Gansiduishengdan                | 12 |
+| Gansiduishengdan           | 12 |
 | 24697176             | 9  |
 | 18851086220          | 9  |
 | 18599999621          | 9  |

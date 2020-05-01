@@ -1,3 +1,6 @@
+- [International Events]（#international-events）
+- [中文活动](#中文活动)
+
 ## International Events
 - [Testnet PoC-1 Bounty](#testnet-poc-1-bounty)
 

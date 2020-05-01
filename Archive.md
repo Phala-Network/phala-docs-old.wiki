@@ -237,9 +237,14 @@
 - [经济白皮书学霸赛](#token-economy-whitepaper-quiz-game)
 - [金色财经抽奖](#jinse-caijing-giveaway)
 - [迎新刮刮卡](#phala-scratch-card)
-  - [Wave 01](#wave-01)
-  - [Wave 02](#wave-02)
+  - [第1期](#wave-01)
+  - [第2期](#wave-02)
+  - [第3期](#第3期)
 
+
+### Polkadot Round Table Talk
+Time: April.27.2020
+[中文社区获奖名单](https://shimo.im/sheets/V9D9K89DjV89VxHy/MODOC/)
 
 ### Token Economy Whitepaper Quiz Game
 Ended on March.26th
@@ -486,7 +491,21 @@ Prize: 10 PHA
 | yiyankanbuwan          | 6             | 0xD863A639c6366B044c7F6EbAc07Fcbb411F51039 |
 | feiyudechibang         | 3             | 0x360970eaEf4D197F44B577684D44600EfA0C5f29 |
 
+#### 第3期
 
-### Polkadot Round Table Talk
-Time: April.27.2020
-[中文社区获奖名单](https://shimo.im/sheets/V9D9K89DjV89VxHy/MODOC/)
+| eth地址                                      | 奖励 | 微信名             | 提交时间                  |
+|--------------------------------------------|----|-----------------|-----------------------|
+| 0xfab0608cb0c50d6d1b8ac44f53de1454501debe0 | 5  | lailaidesign    | 2020\-04\-30 21:02:11 |
+| 0x61007997BB33e74897fAD6D9A9364E909c1f4512 | 4  | huanglanshu3302 | 2020\-04\-30 21:39:12 |
+| 0x4Ac36e535C00744C19CB29f9A920bdDfeD11C260 | 4  | Mr胡             | 2020\-04\-30 21:30:09 |
+| 0x155ef6E396f63501804C192F80D223fD618B9795 | 4  | 邓盛源             | 2020\-04\-30 22:10:58 |
+| 0x7010cd03492d383c5d570f90e2494eb0456bb5e0 | 4  | 合家福             | 2020\-04\-30 22:52:18 |
+| 0x17e35b700e6d014D9cC4cc093D6eFF6e66D9F117 | 4  | 王杰              | 2020\-04\-30 22:07:21 |
+| 0x1b50d1715787c2625ee00d3ed44942e03acc2eff | 4  | 小琳子             | 2020\-04\-30 21:39:16 |
+| 0x91920BEB4248DcDcCEa85fbb41208212b07136c1 | 3  | cf8359          | 2020\-04\-30 21:00:27 |
+| 0xf5904DF4BD02FA909e433BCbA410937f8b97F280 | 3  | 无邪              | 2020\-04\-30 23:21:48 |
+| 0x25Fa2F0bC0DddC17188a51298d0060b74067e4C1 | 3  | WPF             | 2020\-04\-30 21:05:55 |
+| 0xBBA139adFa49e81b3a030040F26588DcE0c34eA1 | 3  | 爱好者             | 2020\-04\-30 20:58:39 |
+| 0x9675F5EB371be7DdceAb4f81Caa62002aBAC82Ea | 3  | 柏人              | 2020\-04\-30 20:58:44 |
+| 0x46f183dB4A8E5E6060de0E9087288470093cddBA | 3  | 高钟              | 2020\-04\-30 21:43:24 |
+| 0x043f54aaFee0f03A2aC4cB41306488044da99C3A | 3  | 慧慧              | 2020\-04\-30 21:16:30 |

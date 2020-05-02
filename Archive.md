@@ -1,3 +1,5 @@
+These events have ended with their prize given to the ETH addresses recorded below. 
+
 - [International Events](#international-events)
 - [中文活动](#中文活动)
 
@@ -248,82 +250,59 @@ Time: April.27.2020
 
 ### Token Economy Whitepaper Quiz Game
 Ended on March.26th
-
-| User-id | Reward | Address(ETH) |
-| -------- | -------- | -------- |
-| Sunjiaxiaomao                 | 15 |
-| xj\-xiake            | 15 |
-| 464955263            | 15 |
-| xigema\_vector       | 12 |
-| Baijuanjuan                  | 12 |
-| 1078434966           | 12 |
-| Banlizhu                  | 12 |
-| kentd168             | 12 |
-| 15168001103          | 12 |
-| Gansiduishengdan           | 12 |
-| 24697176             | 9  |
-| 18851086220          | 9  |
-| 18599999621          | 9  |
-| sam18218223218       | 9  |
-| bird7415             | 9  |
-| Mr\.saesar           | 9  |
-| yangxun448           | 9  |
-| mttoken99            | 9  |
-| wx2702598500         | 9  |
-| Mickey·ZhangLei      | 9  |
-| 景灏                   | 5  |
-| youngwen             | 5  |
-| YSTY88888888         | 5  |
-| hulanguigui          | 5  |
-| haha998888           | 5  |
-| bumomentu            | 5  |
-| qq1240689813         | 5  |
-| W25917245            | 5  |
-| cf8359               | 5  |
-| cfyang1999           | 5  |
-| han2099428622        | 2  |
-| Huifeidehanbao                | 2  |
-| WangYouJian87        | 2  |
-| wx987sdo             | 2  |
-| guoshixi1990         | 2  |
-| theinyer             | 2  |
-| wxid\_z44ohehrvq6z21 | 2  |
-| gcl2736              | 2  |
-| 15179201576          | 2  |
-| JIutong                   | 2  |
-| 15138868926          | 2  |
-| usually51            | 2  |
-| 18047407111          | 2  |
-| Baiejixiaoxiami               | 2  |
-| yuopu1985            | 2  |
-| a28200912            | 2  |
-| aini77889933         | 2  |
-| mxpxjj1              | 2  |
-| xuwei13131           | 2  |
-| ainiyohaihai         | 2  |
-| dagoutizi            | 2  |
-| eostothemoom         | 2  |
-| hello\_boys\_a       | 2  |
-| jiujiucool1          | 2  |
-| shenlanziben1        | 2  |
-| 13851934418          | 2  |
-| Frank                | 2  |
-| Gumingdiaoyu                 | 2  |
-| 821856215            | 2  |
-| fei19880705          | 2  |
-| lovely\_na\-na       | 2  |
-| akai                   | 2  |
-| coolworld            | 2  |
-| 18782997819          | 2  |
-| A\-87\-1             | 2  |
-| assassin\-heartbeat  | 2  |
-| jiyi12036            | 2  |
-| zy5350               | 2  |
-| WJYWG668808          | 2  |
-| in\-key              | 2  |
-| b120181818           | 2  |
-| ilangsir             | 2  |
-| Baichilou                  | 2  |
+| ETH Address | Prize (PHA) |
+|--------------------------------------------|----|
+| 0x17e35b700e6d014D9cC4cc093D6eFF6e66D9F117 | 15 |
+| 0xB9BDFb32D6dD87922c05B3E90C9ba36c73039B43 | 15 |
+| 0xdE488022458659e3C4C68FA8D1E0a48814B25C44 | 12 |
+| 0x17f3CdE5A40691335c57C2561A5516ea293012be | 12 |
+| 0xB06cc3119b88A7709183A13Ac992123c279eD744 | 12 |
+| 0x61162D06F32F36ad98a1ED9708354974BE8D5a9d | 12 |
+| 0x0d3Ef306E7d258152Db2C658272bc438db33E9d1 | 12 |
+| 0x330Cd818fCa7420650aA6Cf0f98f2b8D228DDf7f | 12 |
+| 0xd3151761FDE48E3AC39fCE914e775d7bB8B1E18B | 9  |
+| 0xbbe167e5c3379de355430Dc168d098D7FdcBd2d3 | 9  |
+| 0x155ef6E396f63501804C192F80D223fD618B9795 | 9  |
+| 0x471862fc58e7cF2346C2A2929899b0184d40e279 | 9  |
+| 0xeb5f091430dD31f3b596058720d044DF40123bF9 | 9  |
+| 0x47493de3D406f71FA7cfF5C3C6bA6C4569fBE929 | 9  |
+| 0x0920fa2f6891d4eeabb98dac2ba2f19352c51e71 | 9  |
+| 0x96D3D5BD92d80463d2EbD487c57C9359B7d8DA8C | 9  |
+| 0xae6185fe9f49635902940d5c4d2bd0f1a1404507 | 5  |
+| 0xd6E8c0275FA3170c5f236d33acF4a2baA83c9dE3 | 5  |
+| 0xD20CA6208CEccC183a3D848E0D5F7f924ad4c89a | 5  |
+| 0xB85e756F8A1759DFBD4Ae3A7c9cD1279477CEBb0 | 5  |
+| 0x91920BEB4248DcDcCEa85fbb41208212b07136c1 | 5  |
+| 0x9e5533f7A89Dc1ed2bA7CB1E52CFA643f525AdeE | 5  |
+| 0xaa321104218910e4e930080ca47f2670a57b05d5 | 2  |
+| 0x25322C84167B495DAEd7364f3bb1286977c55F78 | 2  |
+| 0xDB67846763415453A214Ab8A9f7C14A0C8c99BED | 2  |
+| 0x58F16dcD62753CdCA01b4f085D71498Bb26320DE | 2  |
+| 0x9Ba6baA919BAc9Acd901dF3Bfde848FE006D3caE | 2  |
+| 0x1487dA9cF9493F56eC2db13c6D007d53bbbD6006 | 2  |
+| 0xBB0e51f061F67e2E4E19baeE6C04ACf2348A2953 | 2  |
+| 0x2D46d4c0aac8d83E87b74e4Bd3B21a3EB54dd100 | 2  |
+| 0xF7eEde250f53B1440824f8ba0988E3136b650072 | 2  |
+| 0x6C7e7fbFa69f4B5A5Ade1C27BC74fa4290a3b8A3 | 2  |
+| 0xfbf54ca4920a056f5741064d935f89210dea7cbd | 2  |
+| 0x32B72e7167519e64412bC99C67fAD98f772e10a0 | 2  |
+| 0x94c90E0a573Db26467E0e812090A9220c20eDCD3 | 2  |
+| 0xcf697F40Cd18710375C82FcE7e50d149E0857366 | 2  |
+| 0x7Dc19d7b9e00Ce84E57B1c5fD27dC13ce24244B4 | 2  |
+| 0xE91b83c515D8039bcA0c44f1b7dd432cc28F3D3a | 2  |
+| 0x68D71BA58647c20D55711Ccd277935826325f1F5 | 2  |
+| 0xd19edF2bf6A3a5C4FED9Ac75417079608e9F4D66 | 2  |
+| 0x0c0057aF75d6fCb35566621E8639ba06755c4c29 | 2  |
+| 0x17531e3771fd3896D2e5685d84AC7dE3dE2B9764 | 2  |
+| 0x436b8b79dE08f4d7Fd5C81fD11ceaEDD2607Ab4e | 2  |
+| 0x6D98cfD5a33b36765d412DDc09Af009570257661 | 2  |
+| 0xDBd31Fcbe67BD0416c650DD4A3139312c247369D | 2  |
+| 0xae9341e921212a0406395e56a3a9b0bc28204bc1 | 2  |
+| 0x08fFf51caAc01795F1664528584D0cB08867C941 | 2  |
+| 0xCC681FCAC73A986FB05C08aFC09cEAc973A2Fd63 | 2  |
+| 0x4e7363C5Dee8aC9A47FcB5d9510C3feC84764951 | 2  |
+| 0x275229961E9fC6a8f51687E8B488a9fFD6bbA378 | 2  |
+| 0x1Eb527ce74340f7BEd0Bd8F29bF9c39864F778F5 | 2  |
 
 ### Jinse Caijing Giveaway
 Time: 22 April 2020

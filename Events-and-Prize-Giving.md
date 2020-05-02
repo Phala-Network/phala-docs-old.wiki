@@ -3,7 +3,7 @@
 
 ## International Events
 
-### [SGX Motherboard Test]()
+### [SGX Motherboard Test](https://forum.phala.network/t/topic/27)
 
 |ETH Address | Reward (PHA) |
 |--------------------------------------------|-----|

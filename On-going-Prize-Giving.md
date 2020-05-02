@@ -1,3 +1,0 @@
-- Upcoming Events
-  - [KSM StakeDrop]()
-  - [Testnet PoC-2]()

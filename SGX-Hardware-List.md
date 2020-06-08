@@ -1,14 +1,11 @@
-# Contents
+This is an SGX hardware list verified and collected by [Phala SGX testing bounty](https://forum.phala.network/t/topic/27/9). After passing the test, you will receive 100 PHA for each motherboard or device, and they will be listed here.
+
+[![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 
+
   * [I. SGX-supportive CPU](#i-sgx-supportive-cpu)
   * [II. Device](#ii-device)
   * [III. Motherboard](#iii-motherboard)
   * [Reference](#reference)
-
----
-
-This is an SGX hardware list verified and collected by [Phala SGX testing bounty](https://forum.phala.network/t/topic/27/9). After passing the test, you will receive 100 PHA for each motherboard or device, and they will be listed here.
-
-[![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 
  
 
 ## I. SGX-supportive CPU

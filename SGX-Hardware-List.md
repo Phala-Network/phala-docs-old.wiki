@@ -1,65 +1,465 @@
-This is a list of hardware which supports Intel SGX - Software Guard Extensions. Originally forked from [ayeks/SGX-hardware](https://github.com/ayeks/SGX-hardware).
+# Contents
+  * [I. SGX-supportive CPU](#i-sgx-supportive-cpu)
+  * [II. Device](#ii-device)
+  * [III. Motherboard](#iii-motherboard)
+  * [Reference](#reference)
 
-## CPU
+---
 
-Almost all the 6th generation or newer Intel CPUs except high-end Xeon CPUs has SGX support. Please use the [ark.intel.com](https://ark.intel.com) database to list all Intel CPUs that have the SGX feature.
+This is an SGX hardware list verified and collected by [Phala SGX testing bounty](https://forum.phala.network/t/topic/27/9). After passing the test, you will receive 100 PHA for each motherboard or device, and they will be listed here.
+
+[![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 
+ 
+
+## I. SGX-supportive CPU
+
+[Full list in Google Sheet](https://drive.google.com/file/d/15XRgRMyfslwbcvDfRkjWhyg9Y4Hcxe0Z/view?usp=sharing)
+| Model                                  |
+|----------------------------------------|
+| Intel® Xeon® Processor E3\-1280 v6     |
+| Intel® Xeon® Processor E3\-1280 v5     |
+| Intel® Xeon® Processor E3\-1270 v6     |
+| Intel® Xeon® Processor E3\-1270 v5     |
+| Intel® Xeon® Processor E3\-1260L v5    |
+| Intel® Xeon® Processor E3\-1240L v5    |
+| Intel® Xeon® Processor E3\-1240 v6     |
+| Intel® Xeon® Processor E3\-1240 v5     |
+| Intel® Xeon® Processor E3\-1230 v6     |
+| Intel® Xeon® Processor E3\-1230 v5     |
+| Intel® Xeon® Processor E3\-1220 v6     |
+| Intel® Xeon® Processor E3\-1220 v5     |
+| Intel® Xeon® E\-2288G Processor        |
+| Intel® Xeon® E\-2286G Processor        |
+| Intel® Xeon® E\-2278GEL Processor      |
+| Intel® Xeon® E\-2278GE Processor       |
+| Intel® Xeon® E\-2278G Processor        |
+| Intel® Xeon® E\-2274G Processor        |
+| Intel® Xeon® E\-2186G Processor        |
+| Intel® Xeon® E\-2176G Processor        |
+| Intel® Xeon® E\-2174G Processor        |
+| Intel® Celeron® Processor N4120        |
+| Intel® Celeron® Processor N4020        |
+| Intel® Celeron® Processor J4125        |
+| Intel® Celeron® Processor J4025        |
+| Intel® Celeron® Processor G4950        |
+| Intel® Celeron® Processor G4930T       |
+| Intel® Celeron® Processor G4930        |
+| Intel® Celeron® Processor G3950        |
+| Intel® Celeron® Processor G3930TE      |
+| Intel® Celeron® Processor G3930T       |
+| Intel® Celeron® Processor G3930E       |
+| Intel® Celeron® Processor G3930        |
+| Intel® Celeron® Processor G3920        |
+| Intel® Celeron® Processor G3902E       |
+| Intel® Celeron® Processor G3900TE      |
+| Intel® Celeron® Processor G3900T       |
+| Intel® Celeron® Processor G3900E       |
+| Intel® Celeron® Processor G3900        |
+| Intel® Celeron® Processor 4305U        |
+| Intel® Celeron® Processor 3965Y        |
+| Intel® Celeron® Processor 3965U        |
+| Intel® Celeron® Processor 3955U        |
+| Intel® Celeron® Processor 3867U        |
+| Intel® Celeron® Processor 3865U        |
+| Intel® Celeron® Processor 3855U        |
+| Intel® Core™ m7\-6Y75 Processor        |
+| Intel® Core™ m7\-6Y75 Processor        |
+| Intel® Core™ m5\-6Y57 Processor        |
+| Intel® Core™ m5\-6Y54 Processor        |
+| Intel® Core™ m5\-6Y54 Processor        |
+| Intel® Core™ m3\-7Y32 Processor        |
+| Intel® Core™ m3\-7Y30 Processor        |
+| Intel® Core™ m3\-7Y30 Processor        |
+| Intel® Core™ m3\-6Y30 Processor        |
+| Intel® Core™ i9\-9980HK Processor      |
+| Intel® Core™ i9\-9900T Processor       |
+| Intel® Core™ i9\-9900KS Processor      |
+| Intel® Core™ i9\-9900KF Processor      |
+| Intel® Core™ i9\-9900K Processor       |
+| Intel® Core™ i9\-9900 Processor        |
+| Intel® Core™ i9\-9880H Processor       |
+| Intel® Core™ i7\-9850H Processor       |
+| Intel® Core™ i7\-9750HF Processor      |
+| Intel® Core™ i7\-9750H Processor       |
+| Intel® Core™ i7\-9700T Processor       |
+| Intel® Core™ i7\-9700KF Processor      |
+| Intel® Core™ i7\-9700K Processor       |
+| Intel® Core™ i7\-9700F Processor       |
+| Intel® Core™ i7\-9700 Processor        |
+| Intel® Core™ i7\-8665U Processor       |
+| Intel® Core™ i7\-8650U Processor       |
+| Intel® Core™ i7\-8569U Processor       |
+| Intel® Core™ i7\-8565U Processor       |
+| Intel® Core™ i7\-8550U Processor       |
+| Intel® Core™ i7\-8500Y Processor       |
+| Intel® Core™ i7\-7Y75 Processor        |
+| Intel® Core™ i7\-7Y75 Processor        |
+| Intel® Core™ i7\-7920HQ Processor      |
+| Intel® Core™ i7\-7920HQ Processor      |
+| Intel® Core™ i7\-7820HQ Processor      |
+| Intel® Core™ i7\-7820HQ Processor      |
+| Intel® Core™ i7\-7820HK Processor      |
+| Intel® Core™ i7\-7700T Processor       |
+| Intel® Core™ i7\-7700K Processor       |
+| Intel® Core™ i7\-7700K Processor       |
+| Intel® Core™ i7\-7700HQ Processor      |
+| Intel® Core™ i7\-7700 Processor        |
+| Intel® Core™ i7\-7660U Processor       |
+| Intel® Core™ i7\-7600U Processor       |
+| Intel® Core™ i7\-7567U Processor       |
+| Intel® Core™ i7\-7567U Processor       |
+| Intel® Core™ i7\-7560U Processor       |
+| Intel® Core™ i7\-7500U Processor       |
+| Intel® Core™ i7\-7500U Processor       |
+| Intel® Core™ i7\-6970HQ Processor      |
+| Intel® Core™ i7\-6970HQ Processor      |
+| Intel® Core™ i7\-6920HQ Processor      |
+| Intel® Core™ i7\-6870HQ Processor      |
+| Intel® Core™ i7\-6870HQ Processor      |
+| Intel® Core™ i7\-6822EQ Processor      |
+| Intel® Core™ i7\-6822EQ Processor      |
+| Intel® Core™ i7\-6820HQ Processor      |
+| Intel® Core™ i7\-6820HK Processor      |
+| Intel® Core™ i7\-6820EQ Processor      |
+| Intel® Core™ i7\-6820EQ Processor      |
+| Intel® Core™ i7\-6785R Processor       |
+| Intel® Core™ i7\-6785R Processor       |
+| Intel® Core™ i7\-6770HQ Processor      |
+| Intel® Core™ i7\-6770HQ Processor      |
+| Intel® Core™ i7\-6700TE Processor      |
+| Intel® Core™ i7\-6700TE Processor      |
+| Intel® Core™ i7\-6700T Processor       |
+| Intel® Core™ i7\-6700K Processor       |
+| Intel® Core™ i7\-6700HQ Processor      |
+| Intel® Core™ i7\-6700 Processor        |
+| Intel® Core™ i7\-6660U Processor       |
+| Intel® Core™ i7\-6660U Processor       |
+| Intel® Core™ i7\-6650U Processor       |
+| Intel® Core™ i7\-6600U Processor       |
+| Intel® Core™ i7\-6567U Processor       |
+| Intel® Core™ i7\-6560U Processor       |
+| Intel® Core™ i7\-6500U Processor       |
+| Intel® Core™ i7\-10710U Processor      |
+| Intel® Core™ i7\-1065G7 Processor      |
+| Intel® Core™ i7\-1060G7 Processor      |
+| Intel® Core™ i7\-10510Y Processor      |
+| Intel® Core™ i5\-9600T Processor       |
+| Intel® Core™ i5\-9600KF Processor      |
+| Intel® Core™ i5\-9600K Processor       |
+| Intel® Core™ i5\-9600 Processor        |
+| Intel® Core™ i5\-9500T Processor       |
+| Intel® Core™ i5\-9500F Processor       |
+| Intel® Core™ i5\-9500 Processor        |
+| Intel® Core™ i5\-9400T Processor       |
+| Intel® Core™ i5\-9400H Processor       |
+| Intel® Core™ i5\-9400F Processor       |
+| Intel® Core™ i5\-9400 Processor        |
+| Intel® Core™ i5\-9300H Processor       |
+| Intel® Core™ i5\-8365U Processor       |
+| Intel® Core™ i5\-8350U Processor       |
+| Intel® Core™ i5\-8279U Processor       |
+| Intel® Core™ i5\-8265U Processor       |
+| Intel® Core™ i5\-8250U Processor       |
+| Intel® Core™ i5\-8200Y Processor       |
+| Intel® Core™ i5\-7Y57 Processor        |
+| Intel® Core™ i5\-7Y57 Processor        |
+| Intel® Core™ i5\-7Y54 Processor        |
+| Intel® Core™ i5\-7Y54 Processor        |
+| Intel® Core™ i5\-7600T Processor       |
+| Intel® Core™ i5\-7600K Processor       |
+| Intel® Core™ i5\-7600 Processor        |
+| Intel® Core™ i5\-7500T Processor       |
+| Intel® Core™ i5\-7500 Processor        |
+| Intel® Core™ i5\-7440HQ Processor      |
+| Intel® Core™ i5\-7400T Processor       |
+| Intel® Core™ i5\-7400 Processor        |
+| Intel® Core™ i5\-7360U Processor       |
+| Intel® Core™ i5\-7360U Processor       |
+| Intel® Core™ i5\-7300U Processor       |
+| Intel® Core™ i5\-7300U Processor       |
+| Intel® Core™ i5\-7300HQ Processor      |
+| Intel® Core™ i5\-7287U Processor       |
+| Intel® Core™ i5\-7267U Processor       |
+| Intel® Core™ i5\-7260U Processor       |
+| Intel® Core™ i5\-7200U Processor       |
+| Intel® Core™ i5\-7200U Processor       |
+| Intel® Core™ i5\-6685R Processor       |
+| Intel® Core™ i5\-6685R Processor       |
+| Intel® Core™ i5\-6600T Processor       |
+| Intel® Core™ i5\-6600K Processor       |
+| Intel® Core™ i5\-6600 Processor        |
+| Intel® Core™ i5\-6585R Processor       |
+| Intel® Core™ i5\-6585R Processor       |
+| Intel® Core™ i5\-6500TE Processor      |
+| Intel® Core™ i5\-6500TE Processor      |
+| Intel® Core™ i5\-6500T Processor       |
+| Intel® Core™ i5\-6500 Processor        |
+| Intel® Core™ i5\-6442EQ Processor      |
+| Intel® Core™ i5\-6442EQ Processor      |
+| Intel® Core™ i5\-6440HQ Processor      |
+| Intel® Core™ i5\-6440EQ Processor      |
+| Intel® Core™ i5\-6440EQ Processor      |
+| Intel® Core™ i5\-6402P Processor       |
+| Intel® Core™ i5\-6402P Processor       |
+| Intel® Core™ i5\-6400T Processor       |
+| Intel® Core™ i5\-6400 Processor        |
+| Intel® Core™ i5\-6360U Processor       |
+| Intel® Core™ i5\-6350HQ Processor      |
+| Intel® Core™ i5\-6350HQ Processor      |
+| Intel® Core™ i5\-6300U Processor       |
+| Intel® Core™ i5\-6300U Processor       |
+| Intel® Core™ i5\-6300HQ Processor      |
+| Intel® Core™ i5\-6287U Processor       |
+| Intel® Core™ i5\-6267U Processor       |
+| Intel® Core™ i5\-6260U Processor       |
+| Intel® Core™ i5\-6200U Processor       |
+| Intel® Core™ i5\-1035G7 Processor      |
+| Intel® Core™ i5\-1035G4 Processor      |
+| Intel® Core™ i5\-1035G1 Processor      |
+| Intel® Core™ i5\-10310Y Processor      |
+| Intel® Core™ i5\-1030G7 Processor      |
+| Intel® Core™ i5\-1030G4 Processor      |
+| Intel® Core™ i5\-10210Y Processor      |
+| Intel® Core™ i3\-9350KF Processor      |
+| Intel® Core™ i3\-9350K Processor       |
+| Intel® Core™ i3\-9320 Processor        |
+| Intel® Core™ i3\-9300T Processor       |
+| Intel® Core™ i3\-9300 Processor        |
+| Intel® Core™ i3\-9100T Processor       |
+| Intel® Core™ i3\-9100F Processor       |
+| Intel® Core™ i3\-9100 Processor        |
+| Intel® Core™ i3\-8350K Processor       |
+| Intel® Core™ i3\-8145U Processor       |
+| Intel® Core™ i3\-8100 Processor        |
+| Intel® Core™ i3\-7350K Processor       |
+| Intel® Core™ i3\-7320 Processor        |
+| Intel® Core™ i3\-7320 Processor        |
+| Intel® Core™ i3\-7300T Processor       |
+| Intel® Core™ i3\-7300 Processor        |
+| Intel® Core™ i3\-7167U Processor       |
+| Intel® Core™ i3\-7130U Processor       |
+| Intel® Core™ i3\-7100U Processor       |
+| Intel® Core™ i3\-7100U Processor       |
+| Intel® Core™ i3\-7100T Processor       |
+| Intel® Core™ i3\-7100T Processor       |
+| Intel® Core™ i3\-7100H Processor       |
+| Intel® Core™ i3\-7100 Processor        |
+| Intel® Core™ i3\-6320 Processor        |
+| Intel® Core™ i3\-6300T Processor       |
+| Intel® Core™ i3\-6300 Processor        |
+| Intel® Core™ i3\-6167U Processor       |
+| Intel® Core™ i3\-6157U Processor       |
+| Intel® Core™ i3\-6157U Processor       |
+| Intel® Core™ i3\-6102E Processor       |
+| Intel® Core™ i3\-6102E Processor       |
+| Intel® Core™ i3\-6100U Processor       |
+| Intel® Core™ i3\-6100U Processor       |
+| Intel® Core™ i3\-6100TE Processor      |
+| Intel® Core™ i3\-6100TE Processor      |
+| Intel® Core™ i3\-6100T Processor       |
+| Intel® Core™ i3\-6100H Processor       |
+| Intel® Core™ i3\-6100E Processor       |
+| Intel® Core™ i3\-6100E Processor       |
+| Intel® Core™ i3\-6100 Processor        |
+| Intel® Core™ i3\-6098P Processor       |
+| Intel® Core™ i3\-6098P Processor       |
+| Intel® Core™ i3\-6006U Processor       |
+| Intel® Core™ i3\-6006U Processor       |
+| Intel® Core™ i3\-10110Y Processor      |
+| Intel® Core™ i3\-1005G1 Processor      |
+| Intel® Core™ i3\-1000G4 Processor      |
+| Intel® Core™ i3\-1000G1 Processor      |
+| Intel® Pentium® Silver N5030 Processor |
+| Intel® Pentium® Silver J5040 Processor |
+| Intel® Pentium® GoldProcessor 4417U    |
+| Intel® Pentium® GoldProcessor 4415Y    |
+| Intel® Pentium® GoldProcessor 4415U    |
+| Intel® Pentium® GoldProcessor 4410Y    |
+| Intel® Pentium® Gold G5620 Processor   |
+| Intel® Pentium® Gold G5600T Processor  |
+| Intel® Pentium® Gold G5600 Processor   |
+| Intel® Pentium® Gold G5500T Processor  |
+| Intel® Pentium® Gold G5500 Processor   |
+| Intel® Pentium® Gold G5420T Processor  |
+| Intel® Pentium® Gold G5420 Processor   |
+| Intel® Pentium® Gold G5400T Processor  |
+| Intel® Pentium® Gold G5400 Processor   |
+| Intel® Pentium® Gold 5405U Processor   |
+| Intel® Pentium® Processor G4620        |
+| Intel® Pentium® Processor G4600T       |
+| Intel® Pentium® Processor G4600        |
+| Intel® Pentium® Processor G4560T       |
+| Intel® Pentium® Processor G4560        |
+| Intel® Pentium® Processor G4520        |
+| Intel® Pentium® Processor G4500T       |
+| Intel® Pentium® Processor G4500        |
+| Intel® Pentium® Processor G4400TE      |
+| Intel® Pentium® Processor G4400T       |
+| Intel® Pentium® Processor G4400        |
+| Intel® Pentium® Processor 4405Y        |
+| Intel® Pentium® Processor 4405U        |
+| Intel® Xeon® E\-2276G Processor        |
+| Intel® Pentium® Silver N5000 Processor |
+| Intel® Pentium® Silver J5005 Processor |
+| Intel® Pentium® Gold Processor 4425Y   |
+| Intel® Pentium® Gold 6405U Processor   |
+| Intel® Core™ i7\-9850HL Processor      |
+| Intel® Core™ i7\-9850HE Processor      |
+| Intel® Core™ i7\-9700TE Processor      |
+| Intel® Core™ i7\-9700E Processor       |
+| Intel® Core™ i7\-8665UE Processor      |
+| Intel® Core™ i7\-8557U Processor       |
+| Intel® Core™ i7\-7820EQ Processor      |
+| Intel® Core™ i5\-9500TE Processor      |
+| Intel® Core™ i5\-9500E Processor       |
+| Intel® Core™ i5\-9300HF Processor      |
+| Intel® Core™ i5\-8365UE Processor      |
+| Intel® Core™ i5\-8310Y Processor       |
+| Intel® Core™ i5\-8257U Processor       |
+| Intel® Core™ i5\-8210Y Processor       |
+| Intel® Core™ i5\-7442EQ Processor      |
+| Intel® Core™ i5\-7440EQ Processor      |
+| Intel® Core™ i3\-9100TE Processor      |
+| Intel® Core™ i3\-9100HL Processor      |
+| Intel® Core™ i3\-9100E Processor       |
+| Intel® Core™ i3\-8145UE Processor      |
+| Intel® Core™ i3\-8100B Processor       |
+| Intel® Core™ i3\-7102E Processor       |
+| Intel® Core™ i3\-7101TE Processor      |
+| Intel® Core™ i3\-7101E Processor       |
+| Intel® Core™ i3\-7100E Processor       |
+| Intel® Celeron® Processor N4100        |
+| Intel® Celeron® Processor N4000        |
+| Intel® Celeron® Processor G4932E       |
+| Intel® Celeron® Processor G4930E       |
+| Intel® Celeron® Processor 5205U        |
+| Intel® Celeron® Processor 4305UE       |
+| Intel® Celeron® Processor 4205U        |
+| Intel® Celeron® J4105 Processor        |
+| Intel® Celeron® J4005 Processor        |
+| Intel® Celeron® G4920 Processor        |
+| Intel® Celeron® G4900T Processor       |
+| Intel® Celeron® G4900 Processor        |
 
 
-## Mainboards
 
-### Desktop Mainboards 
+## II. Device
 
-| Vendor| Model| Driver Type| Version| Source | Release Date| Reporter ID | 
-|--------|-------|-------------|---------|--------|--------------|---------|
-| ASRock | E3V5 WS | BIOS | 7.10 | [see Issue 13](https://github.com/ayeks/SGX-hardware/issues/13) | 03 Feb 2017 |
-| ASRock | Z270 Extreme 4 | - | - | [see Issue 15](https://github.com/ayeks/SGX-hardware/issues/15) | 2017 |
-| ASRock | Z370 Gaming ITX | BIOS | 1.4 | [see Issue 36](https://github.com/ayeks/SGX-hardware/issues/36) | 2017 |
-| MSI | H170 Gaming M3 Board | BIOS | - | [see Issue 21](https://github.com/ayeks/SGX-hardware/issues/21) | 4 May 2017 |
-| Gigabyte | GA-Z270MX-Gaming 5 | BIOS | F3 | [see Issue 20](https://github.com/ayeks/SGX-hardware/issues/20) | 4 May 2017 |
-| Gigabyte | Z370 AORUS Ultra Gaming (rev. 1.0) | BIOS | - | [see Issue 33](https://github.com/ayeks/SGX-hardware/issues/20) | 30 Nov 2017 |
-| Gigabyte | Z370 AORUS Ultra Gaming (rev. 2.0) | BIOS | F4 | [see Issue 53](https://github.com/ayeks/SGX-hardware/issues/53) | 1 Oct 2018 |
-| MSI | Z370-A PRO | Bios update required | - | [see Issue 56](https://github.com/ayeks/SGX-hardware/issues/56) | 28 Dec 2018 |
-| ASRock | Z390 Pro 4 | BIOS | 4.3 | [see Issue 64](https://github.com/ayeks/SGX-hardware/issues/64) | 16 Sep 2019 |
-| Gigabyte | Z170-Wind-CF | - | - | - |15 MAR 2020 | 朱国民 |
-| MSI | B250M G1 GAMER(MS-7A74)1 | - | - | - |16 MAR 2020 | 唐人 |
-| ASUSTek | PRIME Z370-P II Rev X.0x | - | - | - |14 MAR 2020 | 兰陵萧客 |
-| ASUSTek | B250M-KYLIN	Rev X.0x | - | - | - |15 MAR 2020 | 白卷卷 |
-| ASUSTek | EX-B150M-V Rev X.0x | - | - | - |15 MAR 2020 | 孙家小猫 |
+[Full list in Google Sheet](https://docs.google.com/spreadsheets/d/1CbSd0R_gwd3uONKUugfUg9uNOTqbb-M9ZnkgYfkaGVQ/edit?usp=sharing)
 
-## Notebooks 
+| Brand                  | Poduct                                                                                        |
+|------------------------|-----------------------------------------------------------------------------------------------|
+| LENOVO                 | \_MT\_81VK\_BU\_idea\_FM\_WEI6\-14\-IML                                                       |
+| \-                     | \-                                                                                            |
+| Dell                   | 2016 XPS 13                                                                                   |
+| LENOVO                 | 90HT000NCD                                                                                    |
+| Dell                   | Alienware 13 R3                                                                               |
+| Dell                   | Alienware 15 R3                                                                               |
+| FUJITSU                | D3417\-B2                                                                                     |
+| TOSHIBA                | dynabook R63/D                                                                                |
+| LENOVO                 | E480 20KNA02XCD                                                                               |
+| HP                     | ENVY 15 Notebook PC                                                                           |
+| ASUSTeK COMPUTER INC\. | GL552VW 1\.0                                                                                  |
+| HP                     | HP 240 G4 Notebook PC, HP 246 G4 Notebook PC, HP Notebook 14g, HP Notebook 14q                |
+| HP                     | HP ENVY x360 Convertible                                                                      |
+| HP                     | HP ENVY x360 Convertible 15\-bp0xx                                                            |
+| HP                     | HP Spectre x2 Detachable Ultrabook PC                                                         |
+| HP                     | HP Z240 Tower Workstation                                                                     |
+| Dell                   | Inspiron 11 i3153, Inspiron 11 i3158, Inspiron 13 i7353, Inspiron 13 i7359, Inspiron 15 i7568 |
+| Dell                   | Inspiron 15 7000 Series 7559                                                                  |
+| Dell                   | Inspiron 5378, 5578, 7378, 7579, 7779                                                         |
+| Dell                   | Latitude 7280                                                                                 |
+| Lenovo                 | newer OptiPlex, Latitude, Vostro, Precision                                                   |
+| Intel NUC Kit          | NUC6i3SYK, NUC6i7KYK, NUC6i5SYK, NUC6i3SYH, NUC6i5SYH, NUC7i3BNH                              |
+| Intel                  | NUC7                                                                                          |
+| Intel                  | NUC8                                                                                          |
+| Dell                   | Optiplex 5040                                                                                 |
+| Dell                   | Optiplex 5040                                                                                 |
+| HP                     | Pavilion 15\-ab251ur                                                                          |
+| HP                     | Pavilion Gaming Desktop 690\-07xx                                                             |
+| Dell                   | PowerEdge R230, BIOS 2\.4\.3 or later                                                         |
+| Xiaomi                 | Redmi                                                                                         |
+| Xiaomi                 | RedmiBook 13                                                                                  |
+| TIMI                   | RedmiBook 14                                                                                  |
+| INTEL Corporation      | SKYBAY                                                                                        |
+| Intel Compute Stick    | STK2m364CC                                                                                    |
+| Supermicro             | system 5019\-MR, mainboard X11SSH\-F BIOS 1\.0b or 2\.0b                                      |
+| LENOVO                 | ThinkPad E470                                                                                 |
+| LENOVO                 | ThinkPad E480                                                                                 |
+| Lenovo                 | ThinkPad P70, P50S, T560, T460p, T460s, T460, X260, X230,Carbon X1                            |
+| Lenovo                 | ThinkPad T470p                                                                                |
+| LENOVO                 | ThinkPad X1                                                                                   |
+| Xiaomi                 | TIMI                                                                                          |
+| Xiaomi                 | TIMI                                                                                          |
+| ASUSTeK COMPUTER INC\. | UX331UN 1\.0                                                                                  |
+| Dell                   | Vostro 3471                                                                                   |
+| ASUS                   | X456UA                                                                                        |
+| Dell Inc\.             | XPS 13 9350                                                                                   |
+| Lenovo                 | YangTianM4601c                                                                                |
+| Lenovo                 | YOGA 720                                                                                      |
+| HP                     | Z2 Mini G3                                                                                    |
 
-| Vendor | Model| Driver Type | Version| Source| Release Date| Reporter ID | 
-|--------------|-------|-------------|---------|--------------|--------|----|
-| Dell  | Inspiron 11 i3153, Inspiron 11 i3158, Inspiron 13 i7353, Inspiron 13 i7359, Inspiron 15 i7568 | Chipset Driver   | 1.0.26920. 1393, A00  | dell.com | 10 Sep 2015 |
-| Dell | Inspiron 15 7000 Series 7559 | BIOS | 1.0.3 | [dell.com](http://www.dell.com/support/home/us/en/19/Drivers/DriversDetails?driverId=3FWTM) | 09 Oct 2015 |
-| HP | HP 240 G4 Notebook PC, HP 246 G4 Notebook PC, HP Notebook 14g, HP Notebook 14q  | Chipset | 1.0.26448. 1348 REV: A PASS: 5 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72357.html) | 07 Aug 2015 |
-| HP | ENVY 15 Notebook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 4 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72491.html) | 17 Aug 2015 |
-| HP | HP ENVY x360 Convertible | Chipset | 1.0.26805.1389 REV: A PASS: 5 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72001-72500/sp72316.html) | 04 Sep 2015 |
-| HP | HP Spectre x2 Detachable Ultrabook PC | Chipset | 1.0.26805. 1389 REV: A PASS: 9 | [ftp.hp.com](http://ftp.hp.com/pub/softpaq/sp72501-73000/sp72989.html) | 02 Oct 2015 |
-| LENOVO | ThinkPad T470p | 20J6A017CD | - | - |15 MAR 2020 | Randall吃葡萄皮不吐葡萄 |
-| Xiaomi | TIMI | TM-1607  | - | - |15 MAR 2020 | Plaha.Network |
-## Prebuilt with out-of-box support 
 
-| Device | Vendor | Model |  Source | Date | Confirmed | Reporter ID|
-|--------|--------|-------|---------|------|-----------|---------|
-| Laptop | Lenovo  | ThinkPad P70, P50S, T560, T460p, T460s, T460, X260, X230  | [see Issue 7](https://github.com/ayeks/SGX-hardware/issues/7) | 22 May 2016 | P50, T460s, [X260](http://pastebin.com/c4SP3mNr), [X230](https://github.com/ayeks/SGX-hardware/issues/29) |
-| Laptop | Lenovo | YOGA 720, Carbon X1 | [see Issue 49](https://github.com/ayeks/SGX-hardware/issues/49) | 2 Jul 2018 | YOGA 720, Carbon X1 |
-| PC | Dell  | newer OptiPlex, Latitude, Vostro, Precision  | [see Issue 5](https://github.com/ayeks/SGX-hardware/issues/5) | 20 Apr 2015 | Precision 7710 |
-| Desktop PC | Dell  | Optiplex 5040 | dell.com technical-spec-sheet.pdf | 3 Dec 2015 | |
-| Laptop | Dell | 2016 XPS 13 |  [see Issue 12](https://github.com/ayeks/SGX-hardware/issues/12) [see Issue 16](https://github.com/ayeks/SGX-hardware/issues/16) | 20 Jan 2017 | 2016 XPS 13 9560, 9360 |
-| Laptop | Dell | Alienware 13 R3  | mail | 30 Jan 2017 | Alienware 13 R3 (Kaby Lake i7-7700HQ) |
-| Laptop | Dell | Alienware 15 R3  | [see PR 30](https://github.com/ayeks/SGX-hardware/pull/30) | 05 Sep 2017 | Alienware 15 R3 (Skylake i7-6820HK) |
-| Laptop | Dell | Inspiron 5378, 5578, 7378, 7579, 7779 | [see Issue 18](https://github.com/ayeks/SGX-hardware/issues/18) | 18 Apr 2017 | Inspiron 15 5578 2-in-1 with Intel Kabylake 7500U |
-| Laptop | Dell | Latitude 7280 | [see Issue 52](https://github.com/ayeks/SGX-hardware/issues/52) | 26 Sep 2018 | Dell Latitude 7280 |
-| Mini PC | Intel NUC Kit | NUC6i3SYK, NUC6i7KYK, NUC6i5SYK, NUC6i3SYH, NUC6i5SYH, NUC7i3BNH | SGX software for NUC | 30 Jun 2016 | [NUC7i3BNH](https://github.com/ayeks/SGX-hardware/issues/22) |
-| Compute Stick | Intel Compute Stick | [STK2m364CC](https://ark.intel.com/products/91981/Intel-Compute-Stick-STK2m364CC) | [see Issue 31](https://github.com/ayeks/SGX-hardware/issues/31) | 12 Nov 2017 | STK2m364CC |
-| Laptop | HP  | Pavilion 15-ab251ur  | [see Issue 14](https://github.com/ayeks/SGX-hardware/issues/14) | 18 Feb 2017 | HP Pavilion 15-ab251ur, CPU i7-6500U |
-| Laptop | ASUS | X456UA | [see Issue 18](https://github.com/ayeks/SGX-hardware/issues/18) | 18 Apr 2017 |  |
-| Workstation | HP  | Z2 Mini G3  | [see Pull request 19](https://github.com/ayeks/SGX-hardware/pull/19) | 21 Apr 2017 | HP Z2 Mini G3, CPU Xeon E3-1245 v5 |
-| Workstation | HP  | HP Z240 Tower Workstation  | [see Pull request 23](https://github.com/ayeks/SGX-hardware/pull/23) | 16 Mar 2017 | HP Z240 Tower Workstation, Intel(R) Xeon(R) CPU E3-1240 v5 @ 3.50GHz|
-| Server | Supermicro | system [5019-MR](http://www.supermicro.com/products/system/1U/5019/SYS-5019S-MR.cfm), mainboard [X11SSH-F BIOS 1.0b or 2.0b](http://www.supermicro.com/products/motherboard/Xeon/C236_C232/X11SSH-F.cfm) | [Pressrelease](http://www.supermicro.com/newsroom/pressreleases/2015/press150901_Embedded_IoT_Skylake.cfm) [see Issue 6](https://github.com/ayeks/SGX-hardware/issues/6) | 19 May 2016| [platform services only on specific ME versions](https://github.com/ayeks/SGX-hardware/issues/24) |
-| Server | Dell | PowerEdge R230, BIOS [2.4.3](https://www.dell.com/support/home/us/en/19/drivers/driversdetails?driverId=WDY2P) or later | mail | 23 Feb 2018 | Dell R230, CPU Xeon 1270 v6, BIOS v2.4.3 and BIOS v2.5.0 |
-| Mini PC | Intel NUC Kit | NUC7i5BNH | [see Issue 67](https://github.com/ayeks/SGX-hardware/issues/67) | 9 Oct 2019 | NUC7i5BNH with I5-7260U |
-| Mini PC | Intel NUC Kit | NUC7CJYH, NUC7PJYH | [Issue 48](https://github.com/ayeks/SGX-hardware/issues/48) | 4 Apr 2019 | [NUC7CJYH](https://github.com/ayeks/SGX-hardware/issues/48) |
-| PC | LENOVO | YangTian M4601c | 90E6000KCD | - |15 MAR 2020 | A&C_Nz辉 |
-| Mini PC | Intel NUC Kit | NUC8i5BEH | - | 15 MAR 2020 | NUC8i5BEH with I5-8259U | 挨揍舒服斯基 |
+## III. Motherboard
+
+[Full list in Google Sheet](https://docs.google.com/spreadsheets/d/1CbSd0R_gwd3uONKUugfUg9uNOTqbb-M9ZnkgYfkaGVQ/edit?usp=sharing)
+
+| Brand                                        | Motherboard                                     |
+|----------------------------------------------|-------------------------------------------------|
+| ASUSTeK                                      | ASRock E3V5 WS                                  |
+| ASUSTeK                                      | ASRock Z270 Extreme 4                           |
+| ASUSTeK                                      | ASRock Z370 Gaming ITX                          |
+| ASRock                                       | ASRock Z390 Pro 4                               |
+| Gigabyte Technology Co\., Ltd\.              | B150M\-D2VX\-SI\-CF                             |
+| ASUSTeK COMPUTER INC\.                       | B250 MINING EXPERT                              |
+| MSI                                          | B250M G1 GAMER \(MS\-7A74\) 1                   |
+| ASUSTeK                                      | B250M\-KYLIN Rev X\.0x                          |
+| Gigabyte Technology Co\., Ltd\.              | B360 HD3P\-LM                                   |
+| ASUSTeK COMPUTER INC\.                       | B360M\-PIXIU                                    |
+| ASUSTeK COMPUTER INC\.                       | B360M\-PIXIU Rev X\.0x                          |
+| Gigabyte Technology Co\., Ltd\.              | B365 M AORUS ELITE                              |
+| Gigabyte Technology Co\., Ltd\.              | B365M D2VX SI                                   |
+| Gigabyte Technology Co\., Ltd\.              | B365M H x\.x                                    |
+| Micro\-Star International Co\., Ltd\.        | B365M PRO\-VH \(MS\-7C31\) 1\.0                 |
+| ASUSTeK COMPUTER INC\.                       | B365M\-BASALT Rev X\.0x                         |
+| ASUSTeK COMPUTER INC\.                       | B365M\-KYLIN                                    |
+| ASUSTeK                                      | B365M\-PIXIU                                    |
+| Colorful Technology And Development Co\.,LTD | CVN B365M GAMING PRO V20                        |
+|                                              | DS\_OEM DS\_D506                                |
+| ASUSTeK                                      | EX\-B150M\-V Rev X\.0x                          |
+| ShenZhen MinWin Technology CO\.,LTD          | FP\-B360                                        |
+| Gigabyte                                     | Gigabyte GA\-Z270MX\-Gaming 5                   |
+| Gigabyte                                     | Gigabyte Z170\-Wind\-CF                         |
+| Gigabyte                                     | Gigabyte Z370 AORUS Ultra Gaming \(rev\. 1\.0\) |
+| Gigabyte                                     | Gigabyte Z370 AORUS Ultra Gaming \(rev\. 2\.0\) |
+| Gigabyte Technology Co\., Ltd\.              | H110M\-S2                                       |
+| Gigabyte Technology Co\., Ltd\.              | H310M S2 2\.0                                   |
+| ASRock                                       | J4105M                                          |
+| a                                            | MAXSUN MS\-EARTHSHAKER H310M\-VH                |
+| Micro\-Star International Co\., Ltd\.        | MPG Z390 GAMING EDGE AC \(MS\-7B17\) 2\.0       |
+| MSI                                          | MS\-7A71 1\.0                                   |
+| Micro\-Star International Co\., Ltd\.        | MS\-7B23                                        |
+| MSI                                          | MSI H170 Gaming M3 Board                        |
+|                                              | MSI Z270                                        |
+| MSI                                          | MSI Z370\-A PRO                                 |
+| Intel                                        | NUC8BEB                                         |
+| Dell                                         | OptiPlex 5050                                   |
+| ASUSTeK COMPUTER INC\.                       | PRIME B250M\-PLUS Rev X\.0x                     |
+| ASUSTeK COMPUTER INC\.                       | PRIME B360M\-D Rev X\.0x                        |
+| ASUSTeK COMPUTER INC\.                       | PRIME B365M\-K Rev X\.0x                        |
+| ASUSTeK COMPUTER INC\.                       | PRIME H270M\-PLUS                               |
+| ASUSTeK COMPUTER INC\.                       | PRIME Z270\-P                                   |
+| ASUSTeK                                      | PRIME Z370\-P II Rev X\.0x                      |
+| Intel Corporation                            | S1200SP H57532\-350                             |
+| BIOSTAR Group                                | TB250\-BTC                                      |
+| HP                                           | Type1ProductConfigId                            |
+| Dell                                         | Vostro 5090\-China HDD Protection               |
+| Sugon                                        | X\-Dragon CN 01                                 |
+| Supermicro                                   | X11SSD\-F version 2\.2                          |
+| Supermicro                                   | X11SSD\-F version 2\.3                          |
+| BIOSTAR Group                                | Z270GT6                                         |
+| Gigabyte Technology Co\., Ltd\.              | Z270P\-D3                                       |
+
+## Reference
+
+[ayeks/SGX-hardware](https://github.com/ayeks/SGX-hardware) 

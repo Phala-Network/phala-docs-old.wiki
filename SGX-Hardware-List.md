@@ -456,6 +456,16 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | Supermicro                                   | X11SSD\-F version 2\.3                          |
 | BIOSTAR Group                                | Z270GT6                                         |
 | Gigabyte Technology Co\., Ltd\.              | Z270P\-D3                                       |
+| ASUSTeK COMPUTER INC\.                |    PRIME H270M\-PLUS      |
+| Gigabyte Technology Co\., Ltd\.       |    B360M\-D2V             |
+| Gigabyte Technology Co\., Ltd\.       |   B365M AORUS ELITE      |
+| ASUSTeK COMPUTER INC\.                |   PRIME H310M\-K R2\.0   |
+| Micro\-Star International Co\., Ltd\. |    MS\-7C31 1\.0          |
+| Gigabyte                              |    Z170\-HD3\-CF          |
+| MSI                                   |   MS\-7996               |
+| Gigabyte Technology Co\., Ltd         |   B365 M AORUS ELITE\-CF |
+
+
 
 ## Reference
 

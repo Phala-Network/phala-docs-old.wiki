@@ -1,6 +1,14 @@
-- [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Rorschach)
+- [Testnet Rorschach Tutorial](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Rorschach)
     - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Receive-Rewards) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
     - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
     - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
-- [Prize Giving](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
+- Prize Giving
+    - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
+    - [Records](https://github.com/Phala-Network/phala-docs/wiki/Events-and-Prize-Giving)
+- Airdrop
+    - [Wave I: KSM Stakedrop (ended)](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop)
+    - Wave II: DOT ???drop - Feburary, 2021
+    - Wave III: FIL ???drop - August, 2021
+- Reference
+    - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)

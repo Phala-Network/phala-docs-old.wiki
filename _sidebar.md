@@ -1,5 +1,5 @@
 - [Testnet Rorschach Tutorial](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
-    - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Receive-Rewards) 
+    - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
     - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
     - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)

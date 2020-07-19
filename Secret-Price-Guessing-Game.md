@@ -42,5 +42,7 @@
 
 ![](https://imgkr.cn-bj.ufileos.com/cfdcb06f-e71f-4dcb-be94-bf470646a6b0.png)
 
+### Reward Claiming
 
+Winners will be announced at UTC 10:00 am each day. If you happen to be one of them, you will receive contact from Phala team, and prize token will be dropped to your ETH address. 
  

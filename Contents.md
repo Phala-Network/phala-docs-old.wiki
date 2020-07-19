@@ -1,0 +1,2 @@
+- [Testnet Intro](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Intro)
+    - [Test and Receive Rewards](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Receive-Rewards) 

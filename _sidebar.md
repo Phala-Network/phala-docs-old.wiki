@@ -1,2 +1,6 @@
-- [Testnet Intro](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Intro)
+- [Testnet Introfuction](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Intro)
     - [Test and Receive Rewards](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Receive-Rewards) 
+    - [Run a Full Node](https://github.com/Phala-Network/phala-docs/wiki/Run-a-Full-Node)
+    - [Run a Gatekeeper](https://github.com/Phala-Network/phala-docs/wiki/Run-a-Gatekeeper-Node)
+    - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
+    - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)

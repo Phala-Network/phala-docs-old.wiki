@@ -10,5 +10,6 @@
     - [Wave I: KSM Stakedrop (ended)](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop)
     - Wave II: DOT ???drop - Feburary, 2021
     - Wave III: FIL ???drop - August, 2021
+- [Web3 Analytics](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)

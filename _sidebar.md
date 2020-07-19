@@ -4,4 +4,4 @@
     - [Run a Gatekeeper](https://github.com/Phala-Network/phala-docs/wiki/Run-a-Gatekeeper-Node)
     - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
     - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
-- [Prize Giving]()
+- [Prize Giving](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)

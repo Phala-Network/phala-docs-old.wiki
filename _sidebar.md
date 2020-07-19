@@ -1,4 +1,4 @@
-- [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Intro)
+- [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet-Rorschach)
     - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Receive-Rewards) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
     - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)

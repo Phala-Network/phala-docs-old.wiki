@@ -5,6 +5,8 @@ Preview of [Node Rewards](https://docs.google.com/spreadsheets/d/1pDbdroR4t7XhiP
 ## Full-Node
 As for running a full-node, it’s much easier and simpler. All you need to do is to turn on your PC or laptop 💻 and follow this [tutorial](https://wiki.phala.network/en-us/basics/run-a-full-node/).
 
+### PLEASE send your node name to @ylylenlen in Phala Telegram group for reward claiming
+
 ## Gatekeeper Node
 
 Gatekeeper will be responsible for processing blocks 📦 and Keystore management 🔑, playing a crucial role to guarantee the utility and confidentiality of Phala Network. To run a Gatekeeper node, you need

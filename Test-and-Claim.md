@@ -1,44 +1,11 @@
 Each participant will receive 10 PHA if he follows the tutorial below to test the testnet Rorschach functions. 
 
-
-## (1/7) Creating Account of Rorschach
-  
-1. Click `Account` → `Add Account`
-2. Your account has been successully created if you can see your account in the list. 
-  
-![](https://imgkr.cn-bj.ufileos.com/6c7c3157-2ac6-4663-9b7d-6eddad7e404d.png)
-  
-![](https://imgkr.cn-bj.ufileos.com/69305a1c-d617-4a0c-ab9d-f8d0fa7dfbd4.png)
-
-### How to copy your address 
-Click your avatar to copy address. 
-
-![](https://imgkr.cn-bj.ufileos.com/b2c7f953-635d-4fce-8bd3-eaa81ec93ba9.png)
-
-
-### How to use Vanity Generator
-
-You can create an account with specific characters. 
-Wait for it to generate until the address you like appears. 
-  
-
-![](https://imgkr.cn-bj.ufileos.com/51bb1de1-61c8-4127-9a78-6017bf016cf6.png)
-
-## (2/7) Get tPHA
-  
-You can obtain Phala testnet token `tPHA` trough Phala faucet: 20 tPHA / user per day.
-
-- Using [Telegram faucet](https://t.me/phalafaucet): input `/drip [your testnet address]`
-- Using [Riot faucet](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org): input `!drip [your testnet address]`
-
-
-
-## (3/7) Converting Your Asset
+## (1/5) Converting Your Asset
 
 Loading...
 
 
-## (4/7) Be a Nominator
+## (2/5) Be a Nominator
   
 ### What Is A Nominator?
 
@@ -64,7 +31,7 @@ Similar to [Polkadot](https://wiki.polkadot.network/docs/en/maintain-nominator),
 
 
 
-## (5/7) Vote for A Proposal
+## (3/5) Vote for A Proposal
   
 ### What Is Proposal?  
 
@@ -79,7 +46,7 @@ Proposals are crucial components to a well-developed on-chain democratic system.
 
 ![](https://imgkr.cn-bj.ufileos.com/66aa2868-10ef-492e-89d9-b183178dbbaf.png)
 
-## (6/7) Vote for A Council Candidate 
+## (4/5) Vote for A Council Candidate 
 1. Go to `Council` → `Vote`
 2. Input `vote value`, choose the candidates you want to vote, then click `Submit`.  
 3. Save a screenshot of the notifications for reward claiming. 
@@ -90,7 +57,7 @@ Proposals are crucial components to a well-developed on-chain democratic system.
 
 ![](https://imgkr.cn-bj.ufileos.com/35c3f901-3ebc-4834-aa6e-ac98c35ff52b.png)
 
-## (7/7) Reward Claiming
+## (5/5) Reward Claiming
   
 Fill the [Reward Claiming Form](https://forms.gle/bc1DMR32PqgK1MWH9) correctly. And Reward PHA will be distributed to your ETH Address.   
 Reward PHA will be distrbuted as ERC20 tokens before Phala mainnet launches.    

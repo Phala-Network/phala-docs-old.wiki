@@ -2,6 +2,39 @@ Though Phala has been emphasizing privacy protection, we decided to set an on-ch
 
 Please follow the steps below to identify your on-chain identity. Note that PHA reward will only be distributed to identified ETH addresses. :)
 
+
+## (1/3) Creating Account of Rorschach
+  
+1. Click `Account` → `Add Account`
+2. Your account has been successully created if you can see your account in the list. 
+  
+![](https://imgkr.cn-bj.ufileos.com/6c7c3157-2ac6-4663-9b7d-6eddad7e404d.png)
+  
+![](https://imgkr.cn-bj.ufileos.com/69305a1c-d617-4a0c-ab9d-f8d0fa7dfbd4.png)
+
+### How to copy your address 
+Click your avatar to copy address. 
+
+![](https://imgkr.cn-bj.ufileos.com/b2c7f953-635d-4fce-8bd3-eaa81ec93ba9.png)
+
+
+### How to use Vanity Generator
+
+You can create an account with specific characters. 
+Wait for it to generate until the address you like appears. 
+  
+
+![](https://imgkr.cn-bj.ufileos.com/51bb1de1-61c8-4127-9a78-6017bf016cf6.png)
+
+## (2/3) Get tPHA
+  
+You can obtain Phala testnet token `tPHA` trough Phala faucet: 20 tPHA / user per day.
+
+- Using [Telegram faucet](https://t.me/phalafaucet): input `/drip [your testnet address]`
+- Using [Riot faucet](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org): input `!drip [your testnet address]`
+
+## (3/3) Set On-chain Identity
+
 1. Click `Accounts` → `three dots on the right` → `Set on-chain identity`
 2. Follow the screenshot to fill in the blanks, then click `Set identity`
 3. Sign and submit
@@ -23,15 +56,10 @@ If you are not willing to receive PHA with ETH address, please DM @ylylenlen in 
 
 | Testnet Add\.                                     | ETH Add\.                                  | Full\-Node           |
 |---------------------------------------------------|--------------------------------------------|----------------------|
-| 5CqfxccfJ1QsBSSU9r8b9h3qzAgvxu8UbLPaDGiaf2oWfCw8  | 0x8bba0903eafe4ace596fbffb3ec01dd68daecef2 | 痴人说梦1                |
-| 5EPQFoP9FF5iUZ6qV6aiU6wrGZz63YPKmWPzTPWSUvVurSMr  | 0x8bba0903eafe4ace596fbffb3ec01dd68daecef2 | 痴人说梦1                |
 | 5Fv5cmRBFYmGLtkxADXUJistdaLiGABSWfNetxxQueTMHsim  | 0x8b2180c8eebb9edfcc1f532ab8efe51eba6b5253 | Sochimax             |
 | 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode2          |
 | 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode1          |
 | 5HBFf3TZAyc62g6pFLhLdkv6QHmiR3t7FvWWFXTcPJLMTGUy  | 0x6478cB91d8b88B09815E6442e994030C57EA2eF0 | Phalatore            |
-|                                                   | 0x5A34ee73B9e3986d120cbd26a466e19A9B005A69 | ooo003               |
-|                                                   | 0x5A34ee73B9e3986d120cbd26a466e19A9B005A69 | ooo002               |
-|                                                   | 0x464D876a94De8CBC957a81b15A5dA34f2b66107a | MMX\-001             |
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-tau             |
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-sigma           |
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-rho             |
@@ -49,7 +77,9 @@ If you are not willing to receive PHA with ETH address, please DM @ylylenlen in 
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-beemim          |
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-baekdu          |
 | 5H6nCCsDc3W1KmuS88ejEuCzyiSavSSRVFpAJJd6WKjUPaDE  | 0xB95DC5fef5aa2aa7Dd1F21b7979901BdAB290ae5 | lux\-alfa            |
+| 5CcMNLDYsFWbePHhfMWwgCKf8scsLHxRgkRv2tUtqyK2vZ43  | 0x6BF7550BF182b8428e2cf4fC640ED884FF8C7a57 | Lex\_Prime           |
 | 5Dvuwq2ZSgdji6E2WrZfh7vyZj6XgbQQFKwPuysns6E7sCQr  | 0xcebb4bC65d5141EF6044D5Ceb663582335fBC310 | FD3s                 |
+| 5GmtKqTm8oNTQNnB9ohuHXXVuxnJdy2Zt4MMmvKtrLhwVCAQ  | 0x53D170F3A73508e14638C60bBfCFD86353C35d1F | Crypto\_Rust         |
 | 5DjrbxwD5GJUzha7zya9siFRCHpRhpJgQ2CoCmmy41EHyeSe  | 0xce50f898eDc091B0CbBF393b205b546D1b32ec05 | bogdan2              |
 | 5DjrbxwD5GJUzha7zya9siFRCHpRhpJgQ2CoCmmy41EHyeSe  | 0xce50f898eDc091B0CbBF393b205b546D1b32ec05 | bogdan1              |
 | 5HnJRCcbFaTjaYhmhTiNavSStkxRAmeX2EiEJq2vSnN5Q4TJ  | 0x25Fa2F0bC0DddC17188a51298d0060b74067e4C1 | atinst \| 5HnJRCcbFa |
@@ -62,8 +92,11 @@ If you are not willing to receive PHA with ETH address, please DM @ylylenlen in 
 | 5H6GtiTbrpJyip7NdHTFcUGc3xBufcy64CKrhxXphwLmKwcZ  | 0xb8CA929E2Bd96548cABcabC56CFc9A5147cef0ff |                      |
 | 5Gdhwqznn4D1PV9Gyam3fiHte8kRKe7NJu61BgCu3GvePdyS  | 0xbE46F6D82547180c3c1BD7531aE06045E1Cd24d2 |                      |
 | 5HdnSxsEwQxTxdUGuinXV2nZXfGhEu7XmgdDAm1KoSPinzUp  | 0x6DFfF150bd18d8A99aB3CdcbA88C15d73416D77a |                      |
-| 5CcMNLDYsFWbePHhfMWwgCKf8scsLHxRgkRv2tUtqyK2vZ43  | 0x6BF7550BF182b8428e2cf4fC640ED884FF8C7a57 |                      |
 | 5HSwuFfkf9VtNy55WgVnZx1JvMzSwatbbckY3WQrTYB17wmm  | 0x27357894390dbF768709074f5C5e7Dc239FFc476 |                      |
 | 5GbcbM4wFMSmsCUbL75L5KXWNHNupBGCDkJjQBoTdRSdzmBY  | 0x8F8db8d7C69F428DB3045bb52611A81D0f27b85C |                      |
+| 5CtTGP7D9Re7AdGbViCrDGb8NFXJo9r74AnJsCmsfUBFTyx3  | 0x1cade4c72ccD35870c6D917bfACc2BC7Cc0734C5 |                      |
+| 5ExZwqgrZtWuG56pcCfc1UgqQ1rbWYbEqi4F7rw5hxxq1rgb  | 0x87291FF55DDaA05E6aa6A94316d8117240fAB5C9 |                      |
+| 5FsTokQUYncC9BjUs3efBMZCBmsXtahMAsZfE6yyafWMJk9U  | 0x18f081247ad32af38404d071eb8c246cc4f33534 |                      |
+| 5DPyfo98vLqGEpTWejhEddYxJKcbUfUcWdwZBBRY4xc9JNqS  | 0x2fa92128ecE3901395448bf62Dd5Ff6a35871540 |                      |
 
 

@@ -1,6 +1,6 @@
 Though Phala has been emphasizing privacy protection, we decided to set an on-chain identification session to better identify nodes and testing rewards (it happened before that someone filled in another winner's name in Google sheet to fake reward-claiming records). 
 
-Please follow the steps below to identify your on-chain identity. Note that PHA reward will be distributed identified ETH addresses. :)
+Please follow the steps below to identify your on-chain identity. Note that PHA reward will only be distributed to identified ETH addresses. :)
 
 1. Click `Accounts` → `three dots on the right` → `Set on-chain identity`
 2. Follow the screenshot to fill in the blanks, then click `Set identity`

@@ -5,7 +5,7 @@ Preview of [Node Rewards](https://docs.google.com/spreadsheets/d/1pDbdroR4t7XhiP
 ## Full-Node
 As for running a full-node, it’s much easier and simpler. All you need to do is to turn on your PC or laptop 💻 and follow this [tutorial](https://wiki.phala.network/en-us/basics/run-a-full-node/).
 
-### PLEASE send your node name to @ylylenlen in Phala Telegram group for reward claiming
+### PLEASE send your node name to @ylylenlen in [Phala Telegram group](https://t.me/phalanetwork) for reward claiming
 
 ## Gatekeeper Node
 

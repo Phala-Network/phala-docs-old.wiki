@@ -21,7 +21,10 @@ Please follow the steps below to identify your on-chain identity. Note that PHA 
 Prize PHA will only be distributed to the verified ETH addresses below.
 If you are not willing to receive PHA with ETH address, please DM @ylylenlen in [Phala Telegram](https://t.me/phalanetwork). 
 
-| Testnet Add\.                                    | ETH Add\.                                  |
-|--------------------------------------------------|--------------------------------------------|
-| 5H3zbqukVwHLGWNr8Ug6EawazC3cKgtWECKtrXVLjQnG989o | 0x057a45d19fb0850a220cE188834982d9AC208553 |
-| 5HBFf3TZAyc62g6pFLhLdkv6QHmiR3t7FvWWFXTcPJLMTGUy | 0x6478cB91d8b88B09815E6442e994030C57EA2eF0 |
+| Testnet Add\.                                     | ETH Add\.                                  | Node        |
+|---------------------------------------------------|--------------------------------------------|-------------|
+| 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode2 |
+| 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode1 |
+| 5H3zbqukVwHLGWNr8Ug6EawazC3cKgtWECKtrXVLjQnG989o  | 0x057a45d19fb0850a220cE188834982d9AC208553 |             |
+| 5HBFf3TZAyc62g6pFLhLdkv6QHmiR3t7FvWWFXTcPJLMTGUy  | 0x6478cB91d8b88B09815E6442e994030C57EA2eF0 |             |
+

@@ -26,5 +26,9 @@ If you are not willing to receive PHA with ETH address, please DM @ylylenlen in 
 | 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode2 |
 | 5HmrsWahTwpJYfYFwK6ZXdDQyYkMwZxwQhtQv5DUZo7hxxow  | 0x85E3faC80717D166611678FDf0E0E8dc5E27b242 | RocketNode1 |
 | 5H3zbqukVwHLGWNr8Ug6EawazC3cKgtWECKtrXVLjQnG989o  | 0x057a45d19fb0850a220cE188834982d9AC208553 |             |
-| 5HBFf3TZAyc62g6pFLhLdkv6QHmiR3t7FvWWFXTcPJLMTGUy  | 0x6478cB91d8b88B09815E6442e994030C57EA2eF0 |             |
+| 5HBFf3TZAyc62g6pFLhLdkv6QHmiR3t7FvWWFXTcPJLMTGUy  | 0x6478cB91d8b88B09815E6442e994030C57EA2eF0 | Phalatore   |
+| 5EWarn1zXyRJ7DkXnnFBoFZXqw7Ud7NvJ8vohgwRMHtTXyfC  | 0xbcaaacc608dfd72cff93c478ce32568128452daf |             |
+|                                                   | 0x464D876a94De8CBC957a81b15A5dA34f2b66107a | MMX\-001    |
+| 5Dvuwq2ZSgdji6E2WrZfh7vyZj6XgbQQFKwPuysns6E7sCQr  | 0xcebb4bC65d5141EF6044D5Ceb663582335fBC310 | FD3s        |
+
 

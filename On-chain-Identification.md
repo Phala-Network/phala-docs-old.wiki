@@ -18,6 +18,9 @@ Please follow the steps below to identify your on-chain identity. Note that PHA 
 
 ## Verified On-chain Identity
 
+Prize PHA will only be distributed to the verified ETH addresses below.
+If you are not willing to receive PHA with ETH address, please DM @ylylenlen in [Phala Telegram](https://t.me/phalanetwork). 
+
 | Testnet Add\.                                    | ETH Add\.                                  |
 |--------------------------------------------------|--------------------------------------------|
 | 5H3zbqukVwHLGWNr8Ug6EawazC3cKgtWECKtrXVLjQnG989o | 0x057a45d19fb0850a220cE188834982d9AC208553 |

@@ -54,7 +54,7 @@ You can obtain Phala testnet token `tPHA` trough Phala faucet: 20 tPHA / user pe
 Prize PHA will only be distributed to the verified ETH addresses below.
 If you are not willing to receive PHA with ETH address, please DM @ylylenlen in [Phala Telegram](https://t.me/phalanetwork). 
 
-@ylylenlen is a living human. If he doesn't read your message, don't worry. The verification will soon be done once he saw your message and this will not affect reward claiming. 
+The verification will be processed by a living human. If he doesn't read your message, don't worry. The verification will soon be done once he saw your message and this will not affect reward claiming. 
 
 | Testnet Add\.                                     | ETH Add\.                                  | Full\-Node           |
 |---------------------------------------------------|--------------------------------------------|----------------------|

@@ -9,13 +9,13 @@ Loading...
   
 ### What Is A Nominator?
 
-Similar to [Polkadot](https://wiki.polkadot.network/docs/en/maintain-nominator), on Phala testnet, you can be a **Nominator** by nominating a [Gatekeeper](https://wiki.phala.network/en-us/basics/run-a-gatekeeper/) through staking. Enough nomination is a must for Gatekeepers to pass the competition before starting packaging blocks and managing keystore. Nominators will be able to share returns from Gatekeepers proportionally according the ration their staking occupy. In non-official conversation, this process is called "stake-mining" as well.  
+Similar to [Polkadot](https://wiki.polkadot.network/docs/en/maintain-nominator), on Phala testnet, you can be a **Nominator** by nominating a [Gatekeeper](https://wiki.phala.network/en-us/basics/run-a-gatekeeper/) through staking. Enough nomination is a must for Gatekeepers to pass the competition before starting packaging blocks and managing Keystore. Nominators will be able to share returns from Gatekeepers proportionally according to the ration their staking occupy. In non-official conversation, this process is called "stake-mining" as well.  
 
-## How to nominate?
-1. create a stash and a controller account: `Staking` → `Account actions` → `Stash` , follow the screenshot
+### How to nominate?
+1. create a stash and a controller account: `Staking` → `Account actions` → `Stash`, follow the screenshot
 2. click `+nominator`, input the value you want to bond
-3. use `automatic selection` or mannually select the Gatekeepers you want to nominate, and click `bond & nominate`
-4. save a screenshot of your nomination as follow for reward claiming. 
+3. use `automatic selection` or manually select the Gatekeepers you want to nominate, and click `bond & nominate`
+4. save a screenshot of your nomination as follows for reward claiming. 
   
 ![](https://imgkr.cn-bj.ufileos.com/2f08b2f1-5ea8-4651-8f9a-f0e721f570ed.png)
   

@@ -16,7 +16,7 @@ Please follow the steps below to identify your on-chain identity. Note that PHA 
   
 ![](https://imgkr.cn-bj.ufileos.com/1ca02611-8e6d-4e4d-9f4b-c2ce6e126a3d.png)
 
-### Verified On-chain Identity
+## Verified On-chain Identity
 
 | Testnet Add\.                                    | ETH Add\.                                  |
 |--------------------------------------------------|--------------------------------------------|

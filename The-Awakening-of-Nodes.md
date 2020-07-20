@@ -1,11 +1,12 @@
 Note that both types of nodes will be rewarded during this [incentive program](https://medium.com/phala-network/meet-phala-testnet-rorschach-and-100-000-pha-incentive-program-eb297650f756) (Jul 20 - Aug 20). But full-nodes will not gain returns after Phala mainnet launches, only Gatekeepers do.
 
-Preview of [Node Rewards](https://docs.google.com/spreadsheets/d/1pDbdroR4t7XhiPEPEEim-iU0RL0LhKaW40pdEHLGudo/edit?usp=sharing)
+### Preview of [Node Rewards](https://docs.google.com/spreadsheets/d/1pDbdroR4t7XhiPEPEEim-iU0RL0LhKaW40pdEHLGudo/edit?usp=sharing)
+### [Awakening Points Dashboard](https://poc2-dashboard.phala.network/#/)
 
 ## Full-Node
 As for running a full-node, it’s much easier and simpler. All you need to do is to turn on your PC or laptop 💻 and follow this [tutorial](https://wiki.phala.network/en-us/basics/run-a-full-node/).
 
-### PLEASE send your node name to @ylylenlen in [Phala Telegram group](https://t.me/phalanetwork) for reward claiming
+### PLEASE send your node name to @ylylenlen in [Phala Telegram group](https://t.me/phalanetwork) for reward claiming. 
 
 ## Gatekeeper Node
 

@@ -46,7 +46,7 @@ WHEN: July 20 — Aug 20
 
 In this quest, you will gain different points for completing different achievements. The more points you have, the more PHA rewards you will proportionally share at the end of this event.
 
-Once your node is set up, your points will automatically be computed and displayed on “[Awakening Points Dashboard]()”.
+Once your node is set up, your points will automatically be computed and displayed on “[Awakening Points Dashboard](https://poc2-dashboard.phala.network/#/)”.
 
 The prize pool of full-nodes and Gatekeepers will be separated: **30,000 PHA for full-node running and 70,000 PHA for Gatekeeper running**. And the awakening points design will be as follow: 
 

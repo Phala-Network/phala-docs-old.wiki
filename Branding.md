@@ -11,7 +11,8 @@
 
 ## #3 Web3 Privacy
 
-![](https://imgkr.cn-bj.ufileos.com/d0db97d9-7113-4cf7-9863-25f1be4cbe3d.png)
+
+  ![](https://imgkr.cn-bj.ufileos.com/0e09ed32-c56b-427c-80b8-1f593b03c733.png)
 
 ## #4 Application
 

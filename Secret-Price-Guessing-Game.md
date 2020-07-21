@@ -1,4 +1,4 @@
-### WHEN: To be confirmed
+### WHEN: Will start together with asset converting function
 
 ### Rule
 

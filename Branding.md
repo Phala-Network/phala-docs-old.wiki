@@ -1,3 +1,7 @@
+## Download
+
+[download original file](https://github.com/Phala-Network/phala-docs/tree/master/press%20material)
+
 ## #1 Phala Round
 
 ![](https://imgkr.cn-bj.ufileos.com/3630336c-5856-491b-959a-81036a7632f9.png)

@@ -14,3 +14,4 @@
 - [Web3 Analytics](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)
+    - [Branding](https://github.com/Phala-Network/phala-docs/wiki/Branding)

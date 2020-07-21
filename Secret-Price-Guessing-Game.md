@@ -8,20 +8,7 @@
 
 ### How to
 
-1. [Go](https://app.phala.network/#/phala-poc2/assets) to `Phala PoC-2` → `Settings`
-2. Choose the account used to attend this game. Click `Unlock account`
-3. Go to `Assets` → `transfer`
-4. Change the unit of transfer into **milli**
-5. Input the number meaning the price of the token to be predicted
-6. Input the address `5Ejtt8ngn4v4pNANm7cbdeS7SMybrdsPruVKgfyMReoswcWK` as the recipient, click `make transfer` 
-7. send `secret price guessing + [your testnet address]` to [Phala Telegram group](https://t.me/phalanetwork). 
-8. Pray that tomorrow the price will go as you wish :)
-
-![](https://imgkr.cn-bj.ufileos.com/a5c62c29-8133-4329-9e7e-b6d4b226fe74.png)
-
-![](https://imgkr.cn-bj.ufileos.com/059c7a13-4587-48e8-83a7-65091d1b9bbd.png)
-
-![](https://imgkr.cn-bj.ufileos.com/cfdcb06f-e71f-4dcb-be94-bf470646a6b0.png)
+Loading...
 
 ### Reward Claiming
 

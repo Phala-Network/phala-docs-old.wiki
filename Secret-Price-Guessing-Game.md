@@ -5,25 +5,6 @@
 1. Predict token price after 24 hours at UTC 10:00–10:30 am each day. 
 2. The ones whose predictions are most close to the real-time price next day will be the winners of the day and win PHA rewards.
 
-### Token Prediction Schedule
-
-| Date     | Token to be Predicted |
-|----------|-----------------------|
-| July 20  | BTC                   |
-| July 21  | ETH                   |
-| July 22  | KSM                   |
-| July 23  | BTC                   |
-| July 24  | ETH                   |
-| July 25  | KSM                   |
-| July 26  | BTC                   |
-| July 27  | ETH                   |
-| July 28  | KSM                   |
-| July 29  | BTC                   |
-| July 30  | ETH                   |
-| July 31  | KSM                   |
-| August 1 | BTC                   |
-| August 2 | ETH                   |
-
 
 ### How to
 

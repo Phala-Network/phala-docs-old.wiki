@@ -38,7 +38,7 @@ You can obtain Phala testnet token `tPHA` trough Phala faucet: 20 tPHA / user pe
 1. Click `Accounts` → `three dots on the right` → `Set on-chain identity`
 2. Follow the screenshot to fill in the blanks, then click `Set identity`
 3. Sign and submit
-4. Send a message as follows `[your testnet address]+[your ETH address]+Your telegram name` to @ylylenlen in [Telegram group](https://t.me/phalanetwork)
+4. Please **DM** @DavyZhang or @ylylenlen `[your testnet address]+[your ETH address]+Your telegram name` in [Telegram group](https://t.me/phalanetwork)
 5. After verification, there will be a green check beside your testnet display name. 
 
 ![](https://imgkr.cn-bj.ufileos.com/e7facb3f-6aa8-4a0f-8f41-021543cf10d7.png)

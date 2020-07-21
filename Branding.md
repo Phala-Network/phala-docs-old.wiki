@@ -23,3 +23,10 @@
 ### T-shirt
 
 ![](https://imgkr.cn-bj.ufileos.com/fbc20775-e93c-4245-90d3-8b40d5ae3420.png)
+
+### Internationalization
+
+![](https://imgkr.cn-bj.ufileos.com/dedf8c59-9e5b-4970-bef4-4abdcbcd09dd.png)
+
+![](https://imgkr.cn-bj.ufileos.com/b61c2128-386f-479e-9072-82d186e1e5a9.png)
+

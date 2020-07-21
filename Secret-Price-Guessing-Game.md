@@ -1,4 +1,4 @@
-### WHEN: July 20 — Aug 3
+### WHEN: To be confirmed
 
 ### Rule
 

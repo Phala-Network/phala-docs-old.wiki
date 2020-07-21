@@ -2,7 +2,7 @@
 
 ### Rule
 
-1. Predict token price after 24 hours at UTC 10:00–10:30 am each day. 
+1. Predict token price of UTC 10:00 am day. 
 2. The ones whose predictions are most close to the real-time price next day will be the winners of the day and win PHA rewards.
 
 

@@ -28,7 +28,10 @@ Loading...
 
 ## Master of Guide Writing
 
-Loading...
+| tutorial link                               | author       | PHA reward | eth add                                          |
+|---------------------------------------------|--------------|------------|--------------------------------------------------|
+| https://vk\.com/@rickler\_cash\-nody\-phala | Rickler Cash | 40         | 5CcNGr5sQbHBgBe5jnMEMtf8pAjmuSLB5QAqwhNQ3MB1xY6Y |
+
 
 ## Artist of Text Art
 

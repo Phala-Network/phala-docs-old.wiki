@@ -16,7 +16,7 @@ Loading...
 
 ## Full-node Running & Gatekeeper Running
 
-Please refer to the [dashboard]() on-chain.
+Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chain.
 
 ## Secret Price Guessing Game
 

@@ -24,6 +24,9 @@ Note that PoC-1 is PoA blockchain hosted by Phala team. We may reset the blockch
 
 ![](https://imgkr.cn-bj.ufileos.com/20ab3f06-bbbf-4f6b-87cb-f9406f056c39.png)
 
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 # Phala Testnet “Rorschach” Incentive Program
 
 In the middle of 2020, Phala finally walks into the phase of decentralization — You can now set up nodes to support Phala Network, anytime at anywhere. Testnet Rorschach is featured for functions that outline Phala’s value and vision of privacy protection such as NPoS and Dark Wallet. We hope “The Red Pill of Awakening” could be distributed to more people in more various ways of contributing.

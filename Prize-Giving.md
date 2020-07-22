@@ -33,7 +33,7 @@ Loading...
 
 | tutorial link                               | author       | PHA reward | eth add                                          |
 |---------------------------------------------|--------------|------------|--------------------------------------------------|
-| https://vk.com/@rickler_cash-nody-phala | Rickler Cash | 40         | 5CcNGr5sQbHBgBe5jnMEMtf8pAjmuSLB5QAqwhNQ3MB1xY6Y |
+| https://vk.com/@rickler_cash-nody-phala | Rickler Cash | 40         | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
 
 ## Artist of Text Art
 

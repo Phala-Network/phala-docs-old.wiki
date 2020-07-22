@@ -11,7 +11,10 @@ Index:
 
 ## Test and Receive Rewards
 
-Loading...
+| username  | eth add                                    | PHA reward | passed at          |
+|-----------|--------------------------------------------|------------|--------------------|
+| vintash   | 0x8AcC5677F98b86c407BFA7861f53857430Ba3904 | 10         | 7/22/2020 16:40:39 |
+
 
 
 ## Full-node Running & Gatekeeper Running

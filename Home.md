@@ -5,6 +5,10 @@ Welcome to the official Phala Network wiki!
 * Token Economic Whitepaper: Understand the token economic of Phala Network
 * [Hardware list](SGX-hardware-list-已测过的设备表): Supported SGX devices list for Phala TEE Miners
 
-Phala Testnet Rorschach is LIVE!
+### `Phala Testnet Rorschach is LIVE!`
 
 Click the sidebar to get started → 
+
+- Link: https://app.phala.network/ 
+- Node Dashboard: https://poc2-dashboard.phala.network/#/ 
+- Incentive Program: https://medium.com/phala-network/meet-phala-testnet-rorschach-and-100-000-pha-incentive-program-eb297650f756

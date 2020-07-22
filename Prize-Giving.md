@@ -9,7 +9,7 @@ Index:
 
 
 
-## Test and Receive Rewards
+## Test and Claim
 
 | eth add                                    | PHA reward | passed at          |
 |--------------------------------------------|------------|--------------------|

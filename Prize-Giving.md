@@ -51,7 +51,7 @@ Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chai
 
 Loading...
 
-## Master of Tutorial
+## Reward for Tutorial Creation
 
 | tutorial link                               | author       | PHA reward | eth add                                          |
 |---------------------------------------------|--------------|------------|--------------------------------------------------|

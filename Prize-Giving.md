@@ -56,6 +56,7 @@ Loading...
 | tutorial link                               | author       | PHA reward | eth add                                          |
 |---------------------------------------------|--------------|------------|--------------------------------------------------|
 | https://vk.com/@rickler_cash-nody-phala | Rickler Cash | 40         | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
+| https://youtu.be/vlSJpQ9_cas |  Lime On line  | 230 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
 
 ## Artist of Text Art
 

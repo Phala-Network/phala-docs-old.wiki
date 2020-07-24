@@ -1,11 +1,9 @@
 Index:
-- [Test and Receive Rewards](#test-and-receive-rewards)
-- [Full-node Running & Gatekeeper Running](#full-node-running---gatekeeper-running)
+- [Test and Claim](#test-and-claim)
+- [Full-node Running & Gatekeeper Running](#full-node-running-gatekeeper-running)
 - [Secret Price Guessing Game](#secret-price-guessing-game)
-- [Master of Guide Writing](#master-of-guide-writing)
+- [Reward for Tutorial Creation](#reward-for-tutorial-creation)
 - [Artist of Text Art](#artist-of-text-art)
-
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 

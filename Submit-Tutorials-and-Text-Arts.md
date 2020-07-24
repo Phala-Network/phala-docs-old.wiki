@@ -4,9 +4,21 @@ Simply send the links of your tutorials to @ylylenlen in [Telegram group](https:
 
 Your work will be rewarded as follows:
 
-![](https://imgkr.cn-bj.ufileos.com/ccc1a001-a02b-4485-a64b-5669aa09f926.png)
+| Type | Reward | 
+|---|---|
+| Gatekeeper Set-up Video | 200 PHA/video | 
+| Testnet-related video | 100 PHA/video | 
+| Testnet-related article | 50 PHA/article |
 
-![](https://imgkr.cn-bj.ufileos.com/b27baa6f-4414-4a2f-b027-ed736e6c843d.png)
+| Published on | Extra Reward | 
+|---|---|
+| Geek Forum or Website (HackerNoon, etc.) | 50 PHA/piece | 
+| Video platform (Youtube, etc.) | 30 PHA/piece | 
+| Publication platform (Medium, etc.) | 30 PHA/piece |
+| Social Media (Twitter, Reddit, etc.) | 5 PHA/platform | 
+ 
+
+*Note you can publish your work on different platforms to claim different rewards :) 
 
 ## Submitting Text Arts
 1. Sign up at [Phala Forum]()

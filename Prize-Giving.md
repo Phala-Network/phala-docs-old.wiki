@@ -55,10 +55,13 @@ Loading...
 
 | tutorial link                               | Language | author       | PHA reward | eth add                                          |
 |---------------------------------------------|---| --------------|------------|--------------------------------------------------|
-| https://vk.com/@rickler_cash-nody-phala | русский | Rickler Cash | 40         | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
+| https://vk.com/@rickler_cash-nody-phala | русский | Rickler Cash |  70     | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
 | https://youtu.be/vlSJpQ9_cas | русский |  Lime On line  | 230 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
-| https://medium.com/@vladsarkisov88/phala-testnet-run-a-full-node-9ba8ecdefa41 | English | Lime On line | 40 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
-| https://medium.com/@FlintDen/%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-phala-%D0%B4%D0%BB%D1%8F-ubuntu-20-04-lts-4545cdd0bc19 | русский | Bellamy Black | 40 | 0x8C62e7f1DB83e55a61e2AE27B2e1597124cDB9AB | 
+| https://medium.com/@vladsarkisov88/phala-testnet-run-a-full-node-9ba8ecdefa41 | English | Lime On line | 70 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
+| https://medium.com/@FlintDen/%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-phala-%D0%B4%D0%BB%D1%8F-ubuntu-20-04-lts-4545cdd0bc19 | русский | Bellamy Black | 70 | 0x8C62e7f1DB83e55a61e2AE27B2e1597124cDB9AB | 
+|  https://www.yuque.com/docs/share/65f5fbf5-f03a-4602-9f3d-ddff1f71c6d0?#  | 中文 | 来来 | 70 | 0xfab0608cb0c50d6d1b8ac44f53de1454501debe0 | 
+|  http://www.wakuang.work/2020/07/17/phala%e5%ae%88%e9%97%a8%e4%ba%ba%e6%95%99%e7%a8%8b/  | 中文 | 卢军 | 70 | 0x45339F3ae825bF2FB356D495D2688506F05517b3 | 
+|  http://www.wakuang.work/2020/07/17/phala%e5%85%a8%e8%8a%82%e7%82%b9%e5%a4%9a%e5%bc%80%e6%95%99%e7%a8%8b/?nsukey=NuuFOUNMQilxC91AbkDJQfov82fllLtGxs2b0HYxv587qaKBoJ21l2TQIN1edyUkDlCtFD84JrhUx1M%2FGCEpQm5%2F4u%2B2oNnxiHP0s7puzJxw%2FeL9pq0tp37kE1tChkZjayqiKhx0AODoxKWK1ueqRnOlqcAWP6NCTXQuyqUTWyfyKJHE%2FWLirYNYgY2pccOVzeLUIcUINDzYowDifWNzVg%3D%3D  | 中文 | 卢军 | 70 | 0x45339F3ae825bF2FB356D495D2688506F05517b3 | 
 
 ## Artist of Text Art
 

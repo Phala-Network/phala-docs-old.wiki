@@ -1,4 +1,4 @@
-## notice：The Identification time only needs to be before the end of the event on August 20. If no one responds, please wait.
+## Notice：The Identification time only needs to be before the end of the event on August 20. If no one responds, please wait.
 
 Though Phala has been emphasizing privacy protection, we decided to set an on-chain identification session to better identify nodes and testing rewards (it happened before that someone filled in another winner's name in Google sheet to fake reward-claiming records). 
 

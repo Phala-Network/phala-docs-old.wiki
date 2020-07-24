@@ -57,7 +57,7 @@ Loading...
 |---------------------------------------------|---| --------------|------------|--------------------------------------------------|
 | https://vk.com/@rickler_cash-nody-phala | русский | Rickler Cash | 40         | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
 | https://youtu.be/vlSJpQ9_cas | русский |  Lime On line  | 230 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
-| https://medium.com/@vladsarkisov88/phala-testnet-run-a-full-node-9ba8ecdefa41 | Lime On line | 40 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
+| https://medium.com/@vladsarkisov88/phala-testnet-run-a-full-node-9ba8ecdefa41 | English | Lime On line | 40 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
 ## Artist of Text Art
 
 Loading...

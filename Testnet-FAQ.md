@@ -4,11 +4,11 @@
 
 ### FAQs
 
-- [Event & Procedure](#event---procedure)
+- [Event & Procedure](#event-&-procedure)
     + [How to claim test token?](#how-to-claim-test-token)
-    + [Why is it showing `insufficientblance` when I verify my account?](#why-is-it-showing--insufficientblance--when-i-verify-my-account)
+    + [Why is it showing `insufficientblance` when I verify my account?](#why-is-it-showing-insufficientblance-when-i-verify-my-account)
     + [Why is the tutorial of Secret Price Guessing Game missing?](#why-is-the-tutorial-of-secret-price-guessing-game-missing)
-    + [Can I bond multiple testnet accounts with 1 tg username / ETH address?](#can-i-bond-multiple-testnet-accounts-with-1-tg-username---eth-address)
+    + [Can I bond multiple testnet accounts with 1 tg username / ETH address?](#can-i-bond-multiple-testnet-accounts-with-1-tg-username-eth-address)
 - [Full-node](#full-node)
     + [How to set a full-node?](#how-to-set-a-full-node-)
     + [What if I accidentally shut down my node?](#what-if-i-accidentally-shut-down-my-node-)

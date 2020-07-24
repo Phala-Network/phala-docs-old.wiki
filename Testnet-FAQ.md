@@ -20,7 +20,7 @@
     + [Is there any requirement to be a Gatekeeper?](#is-there-any-requirement-to-be-a-gatekeeper)
     + [Meet this situation while registrating TEE](#meet-this-situation-while-registrating-tee)
     + [Meet this error as below](#meet-this-error-as-below)
-    + [Meet `libsgx_urts.so`:](#meet-libsgx-urtsso-)
+    + [Meet `libsgx_urts.so`:](#meet-libsgx_urtsso)
     + [Is it necessacery to run Gatekeeper node with a static IP?](#is-it-necessacery-to-run-gatekeeper-node-with-a-static-ip)
     + [How many Gatekeeper nodes can I run on one device?](#how-many-gatekeeper-nodes-can-i-run-on-one-device)
     + [Where to check my effective era?](#where-to-check-my-effective-era-1)

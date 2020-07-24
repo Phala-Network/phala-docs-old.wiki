@@ -12,6 +12,20 @@ Index:
 ## Test and Claim
 | eth add                                    | PHA reward | passed at          |
 |--------------------------------------------|------------|--------------------|
+| 0x8bba0903eafe4ace596fbffb3ec01dd68daecef2 | 10         | 7/22               |
+| 0x9bEa8d579a72785Fd79d5356864ec002f02281A9 | 10         | 7/22               |
+| 0x7d4053510C0E2cE0f127cf890FdB84F1A36cDC6D | 10         | 7/22               |
+| 0x55B1478E5fB2323A19F5fdF2a16AfC6e69C559EE | 10         | 7/22               |
+| 0xaCd25Eb81C1a71Cd5087A635879c6e8ab16aD5BB | 10         | 7/22               |
+| 0x58F16dcD62753CdCA01b4f085D71498Bb26320DE | 10         | 7/22               |
+| 0xF22b286fdA7369255376742f360fFCEE4e1FBD42 | 10         | 7/22               |
+| 0xDCBc521Be103Cb6b8232afb0F3600ed66d9493Bf | 10         | 7/22               |
+| 0x83Eb119bAF0600Ae84f9B68F48BfA849659A1c50 | 10         | 7/22               |
+| 0x00197a5f4281FEca76AF2Aa812537a9FFcfEF9E6 | 10         | 7/22               |
+| 0xC58f8fDadB90D114628C0322968b0009a34F0BA4 | 10         | 7/22               |
+| 0x25Fa2F0bC0DddC17188a51298d0060b74067e4C1 | 10         | 7/22               |
+| 0x34cA373F4060f1760F5Ac0f815dc1224Be643cB3 | 10         | 7/22               |
+| 0x17e35b700e6d014d9cc4cc093d6eff6e66d9f117 | 10         | 7/22               |
 | 0x8AcC5677F98b86c407BFA7861f53857430Ba3904 | 10         | 7/22/2020 16:40:39 |
 | 0x765F5D2c05cE18f3B77c91f796A1B42e5679935A | 10         | 7/22/2020 19:56:42 |
 | 0xb8CA929E2Bd96548cABcabC56CFc9A5147cef0ff | 10         | 7/23/2020 1:41:51  |
@@ -27,20 +41,6 @@ Index:
 | 0x2133F226469df87311B1aC384B861542528ee0CF | 10         | 7/23/2020 18:55:46 |
 | 0xf4ac03257c47b2413a4df2cbcc65b84ae3d35007 | 10         | 7/23/2020 19:55:32 |
 | 0x8b2180c8eebb9edfcc1f532ab8efe51eba6b5253 | 10         | 7/23/2020 19:56:35 |
-| 0x8bba0903eafe4ace596fbffb3ec01dd68daecef2 | 10         | 7/22               |
-| 0x9bEa8d579a72785Fd79d5356864ec002f02281A9 | 10         | 7/22               |
-| 0x7d4053510C0E2cE0f127cf890FdB84F1A36cDC6D | 10         | 7/22               |
-| 0x55B1478E5fB2323A19F5fdF2a16AfC6e69C559EE | 10         | 7/22               |
-| 0xaCd25Eb81C1a71Cd5087A635879c6e8ab16aD5BB | 10         | 7/22               |
-| 0x58F16dcD62753CdCA01b4f085D71498Bb26320DE | 10         | 7/22               |
-| 0xF22b286fdA7369255376742f360fFCEE4e1FBD42 | 10         | 7/22               |
-| 0xDCBc521Be103Cb6b8232afb0F3600ed66d9493Bf | 10         | 7/22               |
-| 0x83Eb119bAF0600Ae84f9B68F48BfA849659A1c50 | 10         | 7/22               |
-| 0x00197a5f4281FEca76AF2Aa812537a9FFcfEF9E6 | 10         | 7/22               |
-| 0xC58f8fDadB90D114628C0322968b0009a34F0BA4 | 10         | 7/22               |
-| 0x25Fa2F0bC0DddC17188a51298d0060b74067e4C1 | 10         | 7/22               |
-| 0x34cA373F4060f1760F5Ac0f815dc1224Be643cB3 | 10         | 7/22               |
-| 0x17e35b700e6d014d9cc4cc093d6eff6e66d9f117 | 10         | 7/22               |
 | 0xB9f09A44aBb22875C814698887F234CcFeDb9C6e | 10 | 7/23/2020 20:43:26 |
 | 0xc921E45a19B2904C3627AC640ed5f0dfe837C7BE | 10 | 7/23/2020 21:31:43 |
 | 0x27357894390dbF768709074f5C5e7Dc239FFc476 | 10 | 7/23/2020 22:42:31 |

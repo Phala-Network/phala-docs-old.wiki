@@ -24,8 +24,6 @@ Note that PoC-1 is PoA blockchain hosted by Phala team. We may reset the blockch
 
 ![](https://imgkr.cn-bj.ufileos.com/20ab3f06-bbbf-4f6b-87cb-f9406f056c39.png)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # Phala Testnet “Rorschach” Incentive Program
 
@@ -36,6 +34,8 @@ We named PoC-2 as [Rorschach](https://en.wikipedia.org/wiki/Rorschach_(character
 Start to have fun: [https://app.phala.network/](https://app.phala.network/)
 
 Faucet: [Telegram](https://t.me/phalanetwork) | [Riot](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org)
+
+Explorer: https://explorer.phala.network/
 
 ## Incentives 🎁
 

@@ -4,26 +4,26 @@
 
 ### FAQs
 
-- [Event & Procedure](#event-&-procedure)
+- [Event & Procedure](#event--procedure)
     + [How to claim test token?](#how-to-claim-test-token)
     + [Why is it showing `insufficientblance` when I verify my account?](#why-is-it-showing-insufficientblance-when-i-verify-my-account)
     + [Why is the tutorial of Secret Price Guessing Game missing?](#why-is-the-tutorial-of-secret-price-guessing-game-missing)
     + [Can I bond multiple testnet accounts with 1 tg username / ETH address?](#can-i-bond-multiple-testnet-accounts-with-1-tg-username-eth-address)
 - [Full-node](#full-node)
-    + [How to set a full-node?](#how-to-set-a-full-node-)
-    + [What if I accidentally shut down my node?](#what-if-i-accidentally-shut-down-my-node-)
-    + [What should I do after it shows `InvalidLestenMultiaddr`?](#what-should-i-do-after-it-shows--invalidlestenmultiaddr--)
-    + [What's the difference between TEE, GK, and Node on Phala Dashboard?](#what-s-the-difference-between-tee--gk--and-node-on-phala-dashboard-)
-    + [Can I bond multiple nodes with one testnet accounts?](#can-i-bond-multiple-nodes-with-one-testnet-accounts-)
-    + [Where to check my effective era?](#where-to-check-my-effective-era-)
+    + [How to set a full-node?](#how-to-set-a-full-node)
+    + [What if I accidentally shut down my node?](#what-if-i-accidentally-shut-down-my-node)
+    + [What should I do after it shows `InvalidLestenMultiaddr`?](#what-should-i-do-after-it-shows--invalidlestenmultiaddr-)
+    + [What's the difference between TEE, GK, and Node on Phala Dashboard?](#what-s-the-difference-between-tee-gk-and-node-on-phala-dashboard)
+    + [Can I bond multiple nodes with one testnet accounts?](#can-i-bond-multiple-nodes-with-one-testnet-accounts)
+    + [Where to check my effective era?](#where-to-check-my-effective-era)
 - [Gatekeeper](#gatekeeper)
-    + [Is there any requirement to be a Gatekeeper?](#is-there-any-requirement-to-be-a-gatekeeper-)
+    + [Is there any requirement to be a Gatekeeper?](#is-there-any-requirement-to-be-a-gatekeeper)
     + [Meet this situation while registrating TEE](#meet-this-situation-while-registrating-tee)
     + [Meet this error as below](#meet-this-error-as-below)
-    + [Meet `libsgx_urts.so`:](#meet--libsgx-urtsso--)
-    + [Is it necessacery to run Gatekeeper node with a static IP?](#is-it-necessacery-to-run-gatekeeper-node-with-a-static-ip-)
-    + [How many Gatekeeper nodes can I run on one device?](#how-many-gatekeeper-nodes-can-i-run-on-one-device-)
-    + [Where to check my effective era?](#where-to-check-my-effective-era--1)
+    + [Meet `libsgx_urts.so`:](#meet-libsgx-urtsso-)
+    + [Is it necessacery to run Gatekeeper node with a static IP?](#is-it-necessacery-to-run-gatekeeper-node-with-a-static-ip)
+    + [How many Gatekeeper nodes can I run on one device?](#how-many-gatekeeper-nodes-can-i-run-on-one-device)
+    + [Where to check my effective era?](#where-to-check-my-effective-era-1)
 
 
 

@@ -58,6 +58,8 @@ Loading...
 | https://vk.com/@rickler_cash-nody-phala | русский | Rickler Cash | 40         | 0xbAe5A7676EEfE9DA35bfaC67E83B9097f8903fe2 |
 | https://youtu.be/vlSJpQ9_cas | русский |  Lime On line  | 230 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
 | https://medium.com/@vladsarkisov88/phala-testnet-run-a-full-node-9ba8ecdefa41 | English | Lime On line | 40 | 0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427 | 
+| https://medium.com/@FlintDen/%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D1%82%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B5%D1%82%D0%B8-phala-%D0%B4%D0%BB%D1%8F-ubuntu-20-04-lts-4545cdd0bc19 | русский | Bellamy Black | 40 |  | 
+
 ## Artist of Text Art
 
 Loading...

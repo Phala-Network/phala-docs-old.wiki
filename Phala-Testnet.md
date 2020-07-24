@@ -31,11 +31,10 @@ In the middle of 2020, Phala finally walks into the phase of decentralization �
 
 We named PoC-2 as [Rorschach](https://en.wikipedia.org/wiki/Rorschach_(character)), a fictional character and an anti-hero in the acclaimed 1986 graphic novel miniseries Watchmen, published by DC Comics. His mask displays a constantly morphing inkblot based on the ambiguous designs used in [Rorschach inkblot tests](https://en.wikipedia.org/wiki/Rorschach_inkblot_test), with the mask’s black and white coloring consistent with his sense and view of morality. This is also how he received his name.
 
-Start to have fun: [https://app.phala.network/](https://app.phala.network/)
-
-Faucet: [Telegram](https://t.me/phalanetwork) | [Riot](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org)
-
-Explorer: https://explorer.phala.network/
+- Start to have fun: [https://app.phala.network/](https://app.phala.network/)
+- Faucet: [Telegram](https://t.me/phalanetwork) | [Riot](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org)
+- Explorer: https://explorer.phala.network/
+- Node Reward Dashboard: https://poc2-dashboard.phala.network/#/
 
 ## Incentives 🎁
 

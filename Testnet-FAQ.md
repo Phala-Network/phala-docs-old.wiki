@@ -5,7 +5,7 @@
 ### FAQs
 
 - [Event & Procedure](#event---procedure)
-    + [How to claim test token?](##how-to-claim-test-token-)
+    + [How to claim test token?](###how-to-claim-test-token)
     + [Why is it showing `insufficientblance` when I verify my account?](#why-is-it-showing--insufficientblance--when-i-verify-my-account-)
     + [Why is the tutorial of Secret Price Guessing Game missing?](#why-is-the-tutorial-of-secret-price-guessing-game-missing-)
     + [Can I bond multiple testnet accounts with 1 tg username / ETH address?](#can-i-bond-multiple-testnet-accounts-with-1-tg-username---eth-address-)

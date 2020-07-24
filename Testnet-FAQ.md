@@ -13,7 +13,7 @@
     + [How to set a full-node?](#how-to-set-a-full-node)
     + [What if I accidentally shut down my node?](#what-if-i-accidentally-shut-down-my-node)
     + [What should I do after it shows `InvalidLestenMultiaddr`?](#what-should-i-do-after-it-shows-invalidlestenmultiaddr)
-    + [What's the difference between TEE, GK, and Node on Phala Dashboard?](#what-s-the-difference-between-tee-gk-and-node-on-phala-dashboard)
+    + [What's the difference between TEE, GK, and Node on Phala Dashboard?](#whats-the-difference-between-tee-gk-and-node-on-phala-dashboard)
     + [Can I bond multiple nodes with one testnet accounts?](#can-i-bond-multiple-nodes-with-one-testnet-accounts)
     + [Where to check my effective era?](#where-to-check-my-effective-era)
 - [Gatekeeper](#gatekeeper)

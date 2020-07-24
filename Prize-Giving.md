@@ -76,6 +76,8 @@ Loading...
 |  https://www.yuque.com/docs/share/65f5fbf5-f03a-4602-9f3d-ddff1f71c6d0?#  | 中文 | 来来 | 70 | 0xfab0608cb0c50d6d1b8ac44f53de1454501debe0 | 
 |  http://www.wakuang.work/2020/07/17/phala%e5%ae%88%e9%97%a8%e4%ba%ba%e6%95%99%e7%a8%8b/  | 中文 | 卢军 | 70 | 0x45339F3ae825bF2FB356D495D2688506F05517b3 | 
 |  http://www.wakuang.work/2020/07/17/phala%e5%85%a8%e8%8a%82%e7%82%b9%e5%a4%9a%e5%bc%80%e6%95%99%e7%a8%8b/?nsukey=NuuFOUNMQilxC91AbkDJQfov82fllLtGxs2b0HYxv587qaKBoJ21l2TQIN1edyUkDlCtFD84JrhUx1M%2FGCEpQm5%2F4u%2B2oNnxiHP0s7puzJxw%2FeL9pq0tp37kE1tChkZjayqiKhx0AODoxKWK1ueqRnOlqcAWP6NCTXQuyqUTWyfyKJHE%2FWLirYNYgY2pccOVzeLUIcUINDzYowDifWNzVg%3D%3D  | 中文 | 卢军 | 70 | 0x45339F3ae825bF2FB356D495D2688506F05517b3 | 
+| https://www.youtube.com/watch?v=6lGEPAZAXBA | English | Goo online | 130 |   | 
+
 
 ## Artist of Text Art
 

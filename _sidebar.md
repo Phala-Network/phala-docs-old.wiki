@@ -4,6 +4,7 @@
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
     - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
     - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
+    - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
 - Prize Giving
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
     - [Records](https://github.com/Phala-Network/phala-docs/wiki/Events-and-Prize-Giving)

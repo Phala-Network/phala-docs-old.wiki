@@ -15,6 +15,12 @@ Your work will be rewarded as follows:
 
 ![](https://imgkr.cn-bj.ufileos.com/f6f8a0b3-6833-4fea-b31c-39763fc0738d.png)
 
+![](https://imgkr.cn-bj.ufileos.com/4a76244f-7701-4ed9-84a4-fe0753b95b04.png)
+
+![](https://imgkr.cn-bj.ufileos.com/ebd518d1-218f-41e4-944a-5ce2a13c79b9.png)
+
+
+
 ## Prize Giving
 
 Winners and their prizes will be posted [here](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving).

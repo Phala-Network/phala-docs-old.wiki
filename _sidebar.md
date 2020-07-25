@@ -1,4 +1,4 @@
-- [Testnet Rorschach Tutorial](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
+- [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
     - [⚠Set On-chain Identity](https://github.com/Phala-Network/phala-docs/wiki/On-chain-Identification)
     - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
@@ -12,6 +12,8 @@
     - [Wave I: KSM Stakedrop (ended)](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop)
     - Wave II: DOT ???drop - Feburary, 2021
     - Wave III: FIL ???drop - November, 2021
+- Bounty
+    - [SGX Test](https://github.com/Phala-Network/phala-docs/wiki/Motherboard-SGX-Test)
 - [Web3 Analytics](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)

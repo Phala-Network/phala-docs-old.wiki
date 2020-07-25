@@ -79,7 +79,8 @@ Loading...
 | https://www.youtube.com/watch?v=6lGEPAZAXBA | English | Goo online | 130 | 0x743adcE121f71d3D804D4C91Ad8Ab7dBF1Bc13F2  | 
 | https://medium.com/@wolflee16003557/h%C6%B0%E1%BB%9Bng-d%E1%BA%ABn-ch%E1%BA%A1y-full-node-phalanetwork-c651347b1934 | Tiếng Việt | Lea Pan | 70 | 0x91CAB48E44AD02360341918B932F37F474D051AD  | 
 | https://blog.csdn.net/lico1992/article/details/107452543 | 中文 | 天天都是DerrickLee | 100 | 0x57C191389cb4cf776830564e35d2cE3C5b744531 | 
-
+| https://www.youtube.com/watch?v=lbwOdqXXY_o | English | Goo online | 130 | 0x743adcE121f71d3D804D4C91Ad8Ab7dBF1Bc13F2  | 
+| https://www.youtube.com/watch?v=zFuFnvnxwUg | English | Goo online | 130 | 0x743adcE121f71d3D804D4C91Ad8Ab7dBF1Bc13F2  | 
 
 ## Artist of Text Art
 

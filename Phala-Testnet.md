@@ -33,7 +33,7 @@ We named PoC-2 as [Rorschach](https://en.wikipedia.org/wiki/Rorschach_(character
 
 - Start to have fun: [https://app.phala.network/](https://app.phala.network/)
 - Faucet: [Telegram](https://t.me/phalanetwork) | [Riot](https://matrix.to/#/!rFWHjdPDdmsaJzqRRG:matrix.org?via=matrix.org)
-- Explorer: https://explorer.phala.network/
+- Explorer: https://phala.subscan.io/
 - Node Reward Dashboard: https://poc2-dashboard.phala.network/#/
 
 ## Incentives 🎁

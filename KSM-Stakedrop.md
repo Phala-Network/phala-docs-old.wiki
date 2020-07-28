@@ -1,4 +1,4 @@
-![](https://imgkr.cn-bj.ufileos.com/ff2ccb4f-cfde-4aa6-aa01-eff5c6bee990.png)
+
 
 # Contents
 - [Before Starting](#before-starting)
@@ -10,14 +10,19 @@
   * [2.4 Using PolkaWallet](#24-using-polkawallet)
 - [III. Reward Claiming](#iii-reward-claiming)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+### `Click The Picture for Video Tutorial`
+
+[![](https://imgkr.cn-bj.ufileos.com/23061105-6300-4151-a3af-592a4a07018f.png)](https://lbry.tv/@CryptoHustler101:8/Phala-Stakedrop:0)
+
+presented by [CryptoHustler101](https://lbry.tv/@CryptoHustler101:8)
 
 
----
+### `How to Set ETH Address for Reward Claiming`
 
-[🚀Vedio instruction made by Crypto Hustler 101](https://lbry.tv/@CryptoHustler101:8/Phala-Stakedrop:0)
+Open: https://stakedrop.phala.network/#/stakedrop/setethaddress
 
----
+![](https://imgkr.cn-bj.ufileos.com/da3175bc-a277-4fd1-b92a-44049c551b6b.png)
 
 # Before Starting
 - [What is KSM](https://kusama.network/)

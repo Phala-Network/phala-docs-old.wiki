@@ -13,9 +13,9 @@
 
 ### `Click The Picture for Video Tutorial`
 
-[![](https://imgkr.cn-bj.ufileos.com/23061105-6300-4151-a3af-592a4a07018f.png)](https://lbry.tv/@CryptoHustler101:8/Phala-Stakedrop:0)
-
 presented by [CryptoHustler101](https://lbry.tv/@CryptoHustler101:8)
+
+[![](https://imgkr.cn-bj.ufileos.com/eff5e795-6582-4e35-927b-06da47cbc61c.png)](https://lbry.tv/@CryptoHustler101:8/Phala-Stakedrop:0)
 
 
 ### `How to Set ETH Address for Reward Claiming`

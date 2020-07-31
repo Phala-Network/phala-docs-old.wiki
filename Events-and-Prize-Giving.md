@@ -1,3 +1,9 @@
+### `All PHA DISTRIBUTION RECORDS ORIGINAL FILES`
+
+https://github.com/Phala-Network/phala-docs/tree/master/PHA%20distribution
+
+## Index
+
 - [International Events](#international-events)
 - [中文活动](#中文活动)
 

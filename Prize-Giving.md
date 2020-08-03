@@ -141,7 +141,7 @@ Loading...
 ## Submitted Text Art (Winner will be announced after Aug 17)
 
 | Link of Art | Creator | ETH Address |
-|-----------|--------|--------------|-------------|
+|-----------|--------|--------------|
 | https://forum.phala.network/t/my-textart-phala-networt/449/2 | Lime On line |  0x46F1667B7B452a91c9D77a1a67c6BC0f2D4db427   |
 | http://patorjk.com/software/taag/#p=display&h=0&v=3&f=Doom&t=PHALLUS%20NET%20WORTH%0Aprivate%20parts%20preserving%20protocol | ElektroCrypto |  |
 

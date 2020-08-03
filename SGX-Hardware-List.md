@@ -395,6 +395,12 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | Lenovo                 | YangTianM4601c                                                                                |
 | Lenovo                 | YOGA 720                                                                                      |
 | HP                     | Z2 Mini G3                                                                                    |
+| HP                | HP 288 Pro G2 MT             |
+| Intel Corporation | NUC8BEB J72692\-304          |
+| INTEL Corporation | SKYBAY                       |
+| HP                | Elitebook 850 G4             |
+| HP                | HP 280 G2 MT \(Non\-Legacy\) |
+
 
 
 ## III. Motherboard
@@ -464,6 +470,23 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | Gigabyte                              |    Z170\-HD3\-CF          |
 | MSI                                   |   MS\-7996               |
 | Gigabyte Technology Co\., Ltd         |   B365 M AORUS ELITE\-CF |
+| Gigabyte Technology Co\., Ltd\.       | B360M\-D2V             |
+| Gigabyte Technology Co\., Ltd\.       | B365M AORUS ELITE      |
+| ASUSTeK COMPUTER INC\.                | PRIME H310M\-K R2\.0   |
+| Micro\-Star International Co\., Ltd\. | MS\-7C31 1\.0          |
+| Gigabyte                              | Z170\-HD3\-CF          |
+| Gigabyte Technology Co\., Ltd         | B365 M AORUS ELITE\-CF |
+| MSI                                   | MS\-7996               |
+| Gigabyte Technology Co\., Ltd\.       | B360 HD3P\-LM          |
+| Gigabyte Technology Co\., Ltd         | B360 HD3P\-LM          |
+| ASUSTeK COMPUTER INC\.                | H110M\-R               |
+| ASUSTeK COMPUTER INC\.                | PRIME Z390\-P          |
+| ASUSTeK COMPUTER INC\.                | PRIME B360M\-D         |
+| ASUSTeK COMPUTER INC\.                | PRIME B365M\-K         |
+| Micro\-Star International Co\., Ltd\. | MS\-7B48               |
+| MSI                                   | Z370\-A\-Pro           |
+| ASUSTeK COMPUTER INC\.                | PRIME B365\-PLUS       |
+| ASRockRack                            | E3C246D4U2\-2T 1\.01   |
 
 
 

@@ -2,7 +2,7 @@ Each participant will receive 10 PHA if he follows the tutorial below to test th
 
 ## (1/5) Converting Your Asset
 
-Loading...
+Upgrading...
 
 
 ## (2/5) Be a Nominator

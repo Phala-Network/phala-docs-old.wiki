@@ -489,7 +489,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | ASRockRack                            | E3C246D4U2\-2T 1\.01   |
 | FUJITSU                               | D3401-H2 (S26361-D3401-H2) |
 | ASUSTeK COMPUTER INC.                 | PRIME H310M-R R2.0     |
-
+| Asrock | E3C246D4U2-2T |
 
 
 ## Reference

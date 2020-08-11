@@ -7,7 +7,7 @@
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
 - Prize Giving
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
-    - [Records](https://github.com/Phala-Network/phala-docs/wiki/Events-and-Prize-Giving)
+    - [Records](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
 - Airdrop
     - [Wave I: KSM Stakedrop (ended)](https://github.com/Phala-Network/phala-docs/wiki/KSM-Stakedrop)
     - Wave II: DOT ???drop - Feburary, 2021

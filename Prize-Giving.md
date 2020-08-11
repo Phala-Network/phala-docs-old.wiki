@@ -1,5 +1,5 @@
 Index:
-- [Test and Claim](#test-and-claim)
+- [Test and Claim (PoC-1)](#test-and-claim)
 - [Full-node Running & Gatekeeper Running](#full-node-running--gatekeeper-running)
 - [Secret Price Guessing Game](#secret-price-guessing-game)
 - [Reward for Tutorial Creation](#reward-for-tutorial-creation)

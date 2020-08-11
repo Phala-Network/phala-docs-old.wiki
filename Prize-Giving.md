@@ -6,6 +6,9 @@ Index:
 - [Artist of Text Art](#artist-of-text-art)
 
 ## 1000 Nodes Celebration Giveaway
+
+Ended at: Aug 10, 2020
+
 | User | ETH Add | PHA Reward |
 |------|----------|-----------|
 | @jcgx1 | 0xc3eCfcBeF4CEFCFA61ad7B1B755aDCEd333bC5a0 | 20 | 

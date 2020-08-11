@@ -1,13 +1,12 @@
 Index:
+- [8/1/2020 - 1000 Nodes Celebration Giveaway](#)
 - [Test and Claim (PoC-1)](#test-and-claim)
 - [Full-node Running & Gatekeeper Running](#full-node-running--gatekeeper-running)
 - [Secret Price Guessing Game](#secret-price-guessing-game)
 - [Reward for Tutorial Creation](#reward-for-tutorial-creation)
 - [Artist of Text Art](#artist-of-text-art)
 
-## 1000 Nodes Celebration Giveaway
-
-Ended at: Aug 10, 2020
+## [8/1/2020 - 1000 Nodes Celebration Giveaway](https://twitter.com/Bibox365/status/1287928423411679232)
 
 | User | ETH Add | PHA Reward |
 |------|----------|-----------|

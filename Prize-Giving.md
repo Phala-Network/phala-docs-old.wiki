@@ -5,6 +5,10 @@ Index:
 - [Reward for Tutorial Creation](#reward-for-tutorial-creation)
 - [Artist of Text Art](#artist-of-text-art)
 
+## 1000 Nodes Celebration Giveaway
+| User | ETH Add | PHA Reward |
+|------|----------|-----------|
+| @jcgx1 | 0xc3eCfcBeF4CEFCFA61ad7B1B755aDCEd333bC5a0 | 20 | 
 
 
 ## Test and Claim

@@ -45,7 +45,7 @@ Set on-chain Identity would need **10** test tokens. Please try to obtain more t
 
 ### Why is the tutorial of Secret Price Guessing Game missing? 
   
-[Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game) is now paused for function improvement. We are developing a special address for Phala team member to check the detail of private transfer amount (Which means, we can't identify the source of private transfer either). Please stay tuned with the change of pin message :)
+[Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game) is now paused for function improvement. We are developing a special address for Phala team member to check the detail of the private transfer amount (Which means, we can't identify the source of private transfer either). Please stay tuned with the change of pin message :)
   
 ### Can I bond multiple testnet accounts with 1 tg username / ETH address?
   
@@ -93,23 +93,15 @@ Please go to https://poc2-dashboard.phala.network/#/
 
 ### Is there any requirement to be a Gatekeeper?
   
-Gatekeeper node IS VERY IMPORTANT to Phala Network. It has to run 24/7 with a stable and wide-bandwith network environment, and has to keep upgraded with all Phala updates. 
+Gatekeeper node IS VERY IMPORTANT to Phala Network. It has to run 24/7 with a stable and wide-bandwidth network environment, and has to keep upgraded with all Phala updates. 
   
-For now, you can only use **Linux codes** to operate your Gatekeeper node. Besides, you might get **slashed and lose your PHA** once you went offline or committed wrong operation.  We would not suggest you to set up a Gatekeeper node unless you are familiar with Linux system. :)
+For now, you can only use **Linux codes** to operate your Gatekeeper node. Besides, you might get **slashed and lose your PHA** once you went offline or committed the wrong operation.  We would not suggest you set up a Gatekeeper node unless you are familiar with Linux system. :)
 
 To set up a Gatekeeper Node, you need:
   
 - a device with Intel CPU higher than 6th generation and pass [the SGX test](https://forum.phala.network/t/bounty-motherboard-sgx-test/27). You may refer to [the device list](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List) which has passed before.   
 - follow the [tutorial](https://wiki.phala.network/en-us/basics/run-a-gatekeeper/). 
 
-  
-### Meet this situation while registrating TEE
-
-![](https://imgkr.cn-bj.ufileos.com/81201018-14fc-422f-9d62-327d3feb58cc.png)
-
-![](https://imgkr.cn-bj.ufileos.com/4cbc4d6b-8e37-4d59-ae42-ffb235f05e7c.png)
-
-Please check if your SGX driver is successfully installed and whether your computer is booted in UEFI mode. 
 
 ### Meet this error as below
 ```
@@ -119,16 +111,16 @@ Error while dialing /dns/telemetry.polkadot.io/tcp/443/x-parity-wss/%2Fsubmit%2F
 ```
 
   
-It could be caused by your unstable network. And It's only a warning which would not affect node setting.
+It could be caused by your unstable network. And It's only a warning which would not affect the node setting.
 
   
 ### Meet `libsgx_urts.so`:
   
 Please download the latest version of SGX driver at https://01.org/intel-softwareguard-extensions/downloads/intel-sgx-dcap-1.7-release
   
-### Is it necessacery to run Gatekeeper node with a static IP?
+### Is it necessary to run a Gatekeeper node with a static IP?
   
-Nope. But there could be possibilit of going offline if you are running with an intranet IP.
+Nope. But there could be possibility of going offline if you are running with an intranet IP.
   
 ### How many Gatekeeper nodes can I run on one device?
   

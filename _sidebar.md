@@ -2,7 +2,7 @@
     - [⚠Set On-chain Identity](https://github.com/Phala-Network/phala-docs/wiki/On-chain-Identification)
     - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
-    - [Secret Price Guessing Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game)
+    - [Secret Oracle Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Oracle-Game)
     - [Submit Tutorials and Text Arts](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
 - Prize Giving

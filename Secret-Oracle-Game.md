@@ -2,15 +2,34 @@
 
 ### Rule
 
-1. Predict token price of UTC 10:00 am next day. 
-2. The ones whose predictions are most close to the real-time price next day will be the winners of the day and win PHA rewards.
+1. Predict token price of UTC 12:00pm of the next day. 
+2. The ones whose predictions are most close to the real-time price next-day will be the winners of the day and win PHA rewards.
 
+### Schedule
+
+![](https://imgur.com/ONvYeLK.png)
 
 ### How to
 
-Loading...
+1. Open https://app.phala.network/wallet. If you don't have `Secret PHA` in your wallet, please convert some following [this tutorial](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim).
+2. Click `Secret Transfer`. 
+3. Copy and paste `5Ejtt8ngn4v4pNANm7cbdeS7SMybrdsPruVKgfyMReoswcWK` into the recipient address.
+4. The amount of transfer means the price you predict. Change the unit of transfer into `milli PHA`
+5. Go to https://phala.subscan.io/
+6. Search your account
+7. Go to `Extrinsics`, click the latest Extrinsic Hash, copy it.
+8. Send `oracle game + [your testnet address] + [extrinsic hash]` into https://t.me/phalanetwork
+9. Waiting for the announcement of winners the next day :) 
+
+> For example, if you transferred 11000 milli PHA on Aug 12, it means you think the price of BTC on Aug 13 should be 11000. If it were to be the closest prediction on the next day, you will be the winner.
+
+![](https://imgur.com/eG8BAcl.png)
+![](https://imgur.com/mIfnrNe.png)
+![](https://imgur.com/tl9MNmW.png)
+![](https://imgur.com/pYuykZe.png)
+![](https://imgur.com/CEN88wW.png)
 
 ### Reward Claiming
 
-Winners will be announced at UTC 10:00 am each day. If you happen to be one of them, you will receive contact from Phala team, and prize token will be dropped to your ETH address. 
+Winners will be announced at UTC 12pm when the next round starts. If you happen to be one of them, you will receive contact from Phala team, and prize tokens will be dropped to your ETH address after the event ends. :) 
  

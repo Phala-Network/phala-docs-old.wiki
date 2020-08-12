@@ -157,7 +157,7 @@ Loading...
 | https://www.youtube.com/watch?v=lbwOdqXXY_o | English | Goo online | 130 | 0x743adcE121f71d3D804D4C91Ad8Ab7dBF1Bc13F2  | 
 | https://www.youtube.com/watch?v=zFuFnvnxwUg | English | Goo online | 130 | 0x743adcE121f71d3D804D4C91Ad8Ab7dBF1Bc13F2  | 
 | https://blog.csdn.net/hpzxk/article/details/107730552 | 中文 | Starry | 160 |  0x2810038E8Bfe60A46f5062F38b7A15594Bd025D7  |
-| http://nods.online/phala/ | русский | Алекс | 50  | 0x86c82002c09AFAFBBFD99bFA137cC6B7a3133349 | 
+| http://nods.online/phala/ | русский | Алекс | 80  | 0x86c82002c09AFAFBBFD99bFA137cC6B7a3133349 | 
 
 ## Submitted Text Art (Winner will be announced after Aug 17)
 

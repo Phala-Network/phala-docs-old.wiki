@@ -136,9 +136,11 @@ Index:
 
 Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chain.
 
-## Secret Price Guessing Game
+## Secret Oracle Game
 
-Loading...
+| Date | Winner | ETH Address | PHA | 
+|------|--------|-------------|-----|
+|    |         |              |     |
 
 ## Reward for Tutorial Creation
 

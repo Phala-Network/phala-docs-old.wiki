@@ -21,17 +21,19 @@ Your work will be rewarded as follows:
 *Note you can publish your work on different platforms to claim different rewards :) 
 
 ## Submitting Text Arts
-1. Sign up at [Phala Forum]()
+1. Sign up at [Phala Forum](https://forum.phala.network/)
 2. Create a topic introducing your text art
 3. Your work will be rewarded if you won 1 of the three prizes:
 
-![](https://imgkr.cn-bj.ufileos.com/f6f8a0b3-6833-4fea-b31c-39763fc0738d.png)
+![](https://imgur.com/xicE3Bo.png)
 
-![](https://imgkr.cn-bj.ufileos.com/4a76244f-7701-4ed9-84a4-fe0753b95b04.png)
+### [`Or you can follow this amazing tutorial written by @limeonline`](https://medium.com/@vladylimes/enter-the-phala-network-creative-contest-and-get-100pha-d89720fb2fcf)
 
-![](https://imgkr.cn-bj.ufileos.com/ebd518d1-218f-41e4-944a-5ce2a13c79b9.png)
+### `Example`
 
-
+![](https://imgur.com/y12o6BZ.png)
+![](https://imgur.com/LK4Qq3d.png)
+![](https://imgur.com/c6A5BHM.png)
 
 ## Prize Giving
 

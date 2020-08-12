@@ -1,4 +1,7 @@
-### WHEN: Will start together with asset converting function
+![](https://imgur.com/HUhH6Tb.png)
+
+
+### WHEN: UTC 12pm~6pm each day during 8.13 - 8.27
 
 ### Rule
 

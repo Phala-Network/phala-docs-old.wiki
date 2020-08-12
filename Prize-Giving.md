@@ -2,7 +2,7 @@ Index:
 - [8/1/2020 - 1000 Nodes Celebration Giveaway](#812020---1000-nodes-celebration-giveaway)
 - [Test and Claim (PoC-1)](#test-and-claim)
 - [Full-node Running & Gatekeeper Running](#full-node-running--gatekeeper-running)
-- [Secret Price Guessing Game](#secret-price-guessing-game)
+- [Secret Price Guessing Game](#secret-oracle-game)
 - [Reward for Tutorial Creation](#reward-for-tutorial-creation)
 - [Artist of Text Art](#artist-of-text-art)
 

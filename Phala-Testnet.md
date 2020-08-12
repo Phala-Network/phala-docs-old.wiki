@@ -40,7 +40,7 @@ We named PoC-2 as [Rorschach](https://en.wikipedia.org/wiki/Rorschach_(character
 
 Phala team prepared over 100,000 PHA for testnet Rorschach 👇. The incentive program will be officially launched on UTC 10 am, July 20, 2020.
 
-![](https://imgkr.cn-bj.ufileos.com/5d0036b5-eafa-4847-8660-1ba9e657db4a.png)
+![](https://imgur.com/1HHeyXI.png)
 
 ### #1 The Awakening of Nodes
 
@@ -52,7 +52,7 @@ Once your node is set up, your points will automatically be computed and display
 
 The prize pool of full-nodes and Gatekeepers will be separated: **30,000 PHA for full-node running and 70,000 PHA for Gatekeeper running**. And the awakening points design will be as follow: 
 
-![](https://imgkr.cn-bj.ufileos.com/655d2812-7710-4827-8270-35711d0dbad0.png)
+![](https://imgur.com/akjAPdI.png)
  
 And you can preview your reward in different circumstances using [our reward calculator](https://docs.google.com/spreadsheets/d/1pDbdroR4t7XhiPEPEEim-iU0RL0LhKaW40pdEHLGudo/edit?usp=sharing). 
 
@@ -70,18 +70,17 @@ Follow the [tutorial](https://github.com/Phala-Network/phala-docs/wiki/Test-and-
 4. Vote for a proposal
 5. Vote for a council candidate
 
-### #3 Secret Price Guessing Game
+### #3 Secret Oracle Game
 
-WHEN: July 20 — Aug 3
+WHEN: Aug 13 - Aug 27
 
-Follow the [tutorial](https://github.com/Phala-Network/phala-docs/wiki/Secret-Price-Guessing-Game) and use Phala private transfer function to guess the price of BTC/ETH/KSM.
+Follow the [tutorial](https://github.com/Phala-Network/phala-docs/wiki/Secret-Oracle-Game) and use Phala private transfer function to guess the price of BTC/ETH/KSM.
 
-- Time to predict: UTC 10:00–10:30 am each day
-- Meaning of transferred mllli: the price of BTC/ETH/KSM after 24 hours.
+- Time to predict: UTC 12pm-6pm each day
 
 The ones whose predictions are most close to the real-time price next day will be the winners of the day and win PHA rewards.
 
-![](https://imgkr.cn-bj.ufileos.com/27a99cc2-3db2-411d-95e7-6b7933893bb7.png)
+![](https://imgur.com/7jT7GZF.png)
 
 ### #4 Master of Guide Writing
 
@@ -89,9 +88,9 @@ WHEN: July 20 — Aug 3
 
 Publish tutorials or instructional videos online, and PHA reward will be dropped to your address. Click [here](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts) to check about submitting and claiming rewards. 
 
-![](https://imgkr.cn-bj.ufileos.com/f47bbf22-430e-441d-bf44-3c9d5543b985.png)
+![](https://imgur.com/fGGixDM.png)
 
-![](https://imgkr.cn-bj.ufileos.com/70d32bd1-6813-4003-8506-3e3946a3ee22.png)
+![](https://imgur.com/Bw7e69j.png)
 
 ### #5 Artist of Text Art
 
@@ -99,5 +98,4 @@ WHEN: July 20 — Aug 3
 
 Design or create Phala Testnet Rorschach Text Art with online tools. Publish them on [Phala forum](https://forum.phala.network/c/announcement/8) and your social media, 3 winners will each receive 100 PHA for their talent or popularity. Click [here](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts) to check about submitting and claiming rewards. 
 
-
-![](https://imgkr.cn-bj.ufileos.com/9f508a62-5a85-49fa-af14-798a56b3cdc0.png)
+![](https://imgur.com/fFXc6Zy.png)

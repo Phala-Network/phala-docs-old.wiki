@@ -24,7 +24,7 @@
 8. Send `oracle game + [your testnet address] + [extrinsic hash]` into https://t.me/phalanetwork
 9. Waiting for the announcement of winners the next day :) 
 
-> For example, if you transferred 11000 milli PHA on Aug 12, it means you think the price of BTC on Aug 13 should be 11000. If it were to be the closest prediction on the next day, you will be the winner.
+> For example, if you transferred 11000 milli PHA on Aug 13, it means you think the price of BTC on Aug 14 should be 11000. If it were to be the closest prediction on the next day, you will be the winner.
 
 ![](https://imgur.com/eG8BAcl.png)
 ![](https://imgur.com/mIfnrNe.png)

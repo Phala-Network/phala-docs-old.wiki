@@ -150,12 +150,27 @@ Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chai
 |  Aug 13  |    马    |        0x1E6d0e8A1C89dEAAF437Ce398d9e0cdB812DcCE0      |   10  |
 |  Aug 14  |    磊     |        0x0F3eb04181B7B258d8991dA215EEd955A591273b      |   10  |
 |  Aug 14  |    @Remsou     |              |   10  |
-| Aug 15 | 
-| Aug 15 | 
-| Aug 15 | 
-| Aug 15 | 
-| Aug 15 | 
-| Aug 15 | 
+| Aug 15 |       |              |   10  |
+| Aug 16 |   |              |   15  |
+| Aug 17 |  |              |   15  |
+| Aug 18 |  |              |   15  |
+| Aug 19 |  |              |   20  |
+| Aug 20 | |              |   20  |
+| Aug 21 | |              |   20  |
+| Aug 22 | |              |   25  |
+| Aug 23 | |              |   25  |
+| Aug 24 | |              |   25  |
+| Aug 25 | |              |   30  |
+| Aug 26 | |              |   30  |
+| Aug 27 | |              |   30  |
+
+
+
+
+
+
+
+
 ## Reward for Tutorial Creation
 
 | tutorial link                               | Language | author       | PHA reward | eth add                                          |

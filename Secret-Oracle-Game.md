@@ -10,7 +10,24 @@
 
 ### Schedule
 
-![](https://imgur.com/ONvYeLK.png)
+| Round | Date    | Token | PHA/winner |
+|-------|---------|-------|------------|
+| 1     | 14\-Aug | BTC   | 10         |
+| 2     | 15\-Aug | DOT   | 10         |
+| 3     | 16\-Aug | BTC   | 10         |
+| 4     | 17\-Aug | KSM   | 15         |
+| 5     | 18\-Aug | DOT   | 15         |
+| 6     | 19\-Aug | BTC   | 15         |
+| 7     | 20\-Aug | KSM   | 20         |
+| 8     | 21\-Aug | DOT   | 20         |
+| 9     | 22\-Aug | BTC   | 20         |
+| 10    | 23\-Aug | KSM   | 25         |
+| 11    | 24\-Aug | DOT   | 25         |
+| 12    | 25\-Aug | BTC   | 25         |
+| 13    | 26\-Aug | KSM   | 30         |
+| 14    | 27\-Aug | DOT   | 30         |
+| 15    | 28\-Aug | BTC   | 30         |
+
 
 ### How to
 

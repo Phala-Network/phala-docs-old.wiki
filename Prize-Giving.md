@@ -11,7 +11,7 @@ Index:
 | User | ETH Add | PHA Reward |
 |------|----------|-----------|
 | @jcgx1 | 0xc3eCfcBeF4CEFCFA61ad7B1B755aDCEd333bC5a0 | 20 | 
-
+| @PacoBits |  0x765F5D2c05cE18f3B77c91f796A1B42e5679935A | 20 | 
 
 ## Test and Claim
 | eth add                                    | PHA reward | passed at          |
@@ -147,8 +147,15 @@ Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chai
 
 | Date | Winner | ETH Address | PHA | 
 |------|--------|-------------|-----|
-|    |         |              |     |
-
+|  Aug 13  |    马    |        0x1E6d0e8A1C89dEAAF437Ce398d9e0cdB812DcCE0      |   10  |
+|  Aug 14  |    磊     |        0x0F3eb04181B7B258d8991dA215EEd955A591273b      |   10  |
+|  Aug 14  |    @Remsou     |              |   10  |
+| Aug 15 | 
+| Aug 15 | 
+| Aug 15 | 
+| Aug 15 | 
+| Aug 15 | 
+| Aug 15 | 
 ## Reward for Tutorial Creation
 
 | tutorial link                               | Language | author       | PHA reward | eth add                                          |

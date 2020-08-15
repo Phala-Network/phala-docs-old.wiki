@@ -1,3 +1,5 @@
+### `WHEN: until next upgrade`
+
 Each participant will receive 10 PHA if he follows the tutorial below to test the testnet Rorschach functions. 
 
 ## (1/4) Converting Your Asset

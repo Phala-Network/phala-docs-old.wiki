@@ -1,4 +1,4 @@
-### `WHEN: until next upgrade`
+### `WHEN: until next upgrade :)`
 
 Each participant will receive 10 PHA if he follows the tutorial below to test the testnet Rorschach functions. 
 

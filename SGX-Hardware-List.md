@@ -400,6 +400,11 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | INTEL Corporation | SKYBAY                       |
 | HP                | Elitebook 850 G4             |
 | HP                | HP 280 G2 MT \(Non\-Legacy\) |
+| MSI    | MS\-7976 |
+| LENOVO | 313A     |
+| MECHREVO   | B360\-N\(E\) |
+| Dell Inc\. | 08NPPY A00   |
+
 
 
 
@@ -490,6 +495,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | FUJITSU                               | D3401-H2 (S26361-D3401-H2) |
 | ASUSTeK COMPUTER INC.                 | PRIME H310M-R R2.0     |
 | Asrock | E3C246D4U2-2T |
+| SY Technology Co\., Ltd\. |    SY\-H310M GAMING |
 
 
 ## Reference

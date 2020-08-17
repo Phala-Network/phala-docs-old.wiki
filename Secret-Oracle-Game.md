@@ -15,7 +15,7 @@
 | 1     | 14\-Aug | BTC   | 10         | @马 @Remsou
 | 2     | 15\-Aug | DOT   | 10         | @磊
 | 3     | 16\-Aug | BTC   | 10         | @t1n6 @邓盛源 
-| 4     | 17\-Aug | KSM   | 15         | 5 people
+| 4     | 17\-Aug | KSM   | 15         | /
 | 4     | 18\-Aug | KSM   | 15         | 5 people
 | 5     | 19\-Aug | DOT   | 15         | 5 people
 | 6     | 20\-Aug | BTC   | 15         | 5 people

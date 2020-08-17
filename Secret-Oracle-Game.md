@@ -6,7 +6,7 @@
 ### Rule
 
 1. Predict token price of UTC 12:00pm of the next day. 
-2. The ones whose predictions are most close to the real-time price next-day will be the winners of the day and win PHA rewards.
+2. 5 winners whose predictions are most close to the real-time price next-day will be the winners of the day and win PHA rewards.
 
 ### Schedule
 

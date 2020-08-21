@@ -6,7 +6,9 @@ Note that both types of nodes will be rewarded during this [incentive program](h
 ## Full-Node
 As for running a full-node, it’s much easier and simpler. All you need to do is to turn on your PC or laptop 💻 and follow this [tutorial](https://wiki.phala.network/en-us/basics/run-a-full-node/).
 
-### PLEASE send your node name to @ylylenlen in [Phala Telegram group](https://t.me/phalanetwork) for reward claiming. 
+### `NOTE THAT ONE FULL NODE CAN ONLY BE BONDED WITH ONE TESTNET ADDRESS. IF YOU HAVE 20 FULL NODES YOU WILL NEED 20 ADDRESSES`.
+
+PLEASE send your node name to @ylylenlen in [Phala Telegram group](https://t.me/phalanetwork) for reward claiming. 
 
 ## Gatekeeper Node
 

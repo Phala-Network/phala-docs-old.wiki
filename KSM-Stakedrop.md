@@ -25,6 +25,21 @@
 ![](https://imgur.com/iX5UgY7.png)
 
 
-### Support Us 
+## FAQ
+### 1. Can I bond 2 KSM addresses with 1 ETH address?
+
+Yes you can.
+
+### 2. Will my reward be gone if I don't claim it recently?
+
+Though we can keep it for you for quite some time (like years), we still suggest you to claim your reward asap. :)
+
+### 3. Why I can't see the `Claim` button in step 2?
+
+The bonding of step 1 might take a few moments to be confirmed by the blockchain. So if you don't see the button, you can wait some minutes, grap a cup of coffee, then try again.
+
+If you need more help or have any other questions, please join the community link below :p
+
+## Support Us 
 
  [![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 

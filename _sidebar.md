@@ -1,5 +1,5 @@
 - [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
-    - [⚠Set On-chain Identity](https://github.com/Phala-Network/phala-docs/wiki/On-chain-Identification)
+    - [Create A Account](https://github.com/Phala-Network/phala-docs/wiki/Create-a-Phala-Account)
     - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/Test-and-Claim) 
     - [The Awakening of Nodes](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
     - [Secret Oracle Game](https://github.com/Phala-Network/phala-docs/wiki/Secret-Oracle-Game)

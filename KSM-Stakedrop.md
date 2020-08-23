@@ -4,10 +4,10 @@
 
 ## Before Starting
 
-Please go to https://stakedrop.phala.network/ --> My Nomination and check whether you can claim PHA rewards. 
+Please go to https://stakedrop.phala.network/ --> `My Nomination` and check whether you can claim PHA rewards. 
 Your stakedrop might fail if you didn't stake KSM to whitelist validators or didn't stakedrop for more than 30 days. 
 
-![](https://imgur.com/g5myM7X)
+![](https://imgur.com/g5myM7X.png)
 
 ## I. Bond your ETH address
 1. Go to https://stakedrop.phala.network/#/stakedrop/setethaddress 

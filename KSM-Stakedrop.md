@@ -53,6 +53,11 @@ The bonding of step 1 might take a few moments to be confirmed by the blockchain
 
 If you need more help or have any other questions, please join the community link below :p
 
+### 4. Why I can't receive my PHA using MetaMask ETH account?
+
+1. Please add PHA contract `0x6c5ba91642f10282b576d91922ae6448c9d52f4e` into your MetaMask to display your PHA balance
+2. Go to Etherscan.io --> click `ERC20 Token Txns` --> check whether you've received PHA or not. 
+
 ## Support Us 
 
  [![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 

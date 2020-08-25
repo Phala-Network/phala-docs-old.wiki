@@ -32,6 +32,10 @@ Your stakedrop might fail if you didn't stake KSM to whitelist validators or did
 ![](https://imgur.com/iX5UgY7.png)
 
 
+## III. Check Your Reward:
+
+Once the claiming is succeeded, you will be able to see a blue link of Etherscan on the claiming page. 
+
 ## FAQ
 ### 1. Can I bond 2 KSM addresses with 1 ETH address?
 

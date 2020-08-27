@@ -345,7 +345,6 @@ Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chai
 | ANN Date  | Token | Prize/PHA | Winner       | Prediction          | Real\-time Price |
 |-----------|-------|-----------|--------------|---------------------|------------------|
 | 2020/8/13 | BTC   | 10        | 马            | $11,404\.00         | $11,389\.00      |
-| 2020/8/14 | KSM   | 10        | 磊            | $13\.60             | $13\.53          |
 | 2020/8/14 | BTC   | 10        | Remsou       | $11,602\.00         | $11,727\.19      |
 | 2020/8/15 | DOT   | 10        | t1n6         | $3\.14              | $3\.13           |
 | 2020/8/16 | BTC   | 15        | 邓盛源          | $11,863\.00         | $11,880\.91      |
@@ -401,7 +400,7 @@ Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chai
 | 2020/08/27 | KSM | 30 | 海河             | $32\.7000     | $31\.380     |
 | 2020/08/27 | KSM | 30 | 莱斯威特           | $33\.5400     | $31\.380     |
 | 2020/8/28 | DOT   | 30        |              |                     |                  |
-
+| 2020/8/29 | KSM | 30 |   |                     |                  |
 
 
 ## Reward for Tutorial Creation

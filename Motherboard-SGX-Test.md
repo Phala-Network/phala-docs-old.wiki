@@ -146,13 +146,13 @@ Phala will not be responsible for any later crashes or data loss if you choose t
 1. Open the folder
 2. Right-click and choose `Open in Terminal` in the margin space.
 
-![](https://imgkr.cn-bj.ufileos.com/8ff32c72-7520-492e-9ade-24f443a92df3.png)
+![](https://imgur.com/st2du4t.png)
 
 3. Input `sudo ./phala-sgx-init.sh`
 4. Input `your password` (note that the cursor won’t move while inputting)
 5. Wait until it output like:
 
-![](https://imgkr.cn-bj.ufileos.com/00f1570b-f700-4f46-9e29-f900283ccf7e.png)
+![](https://imgur.com/036lOnQ.png)
 
 6. Input: `reboot`, press `enter` and wait until it's rebooted.
 7. Open the folder, and right-click, and choose `Open in Terminal` again.
@@ -164,7 +164,7 @@ Phala will not be responsible for any later crashes or data loss if you choose t
 
 If it show like:
 
-![](https://imgkr.cn-bj.ufileos.com/3ed3243e-0e07-4341-92f3-06ec5fa35b9b.png)
+![](https://imgur.com/Ayt5UTR.png)
 
 **CONGRATS! YOU PASSED!**
 

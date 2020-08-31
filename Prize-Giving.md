@@ -6,12 +6,19 @@ Index:
 - [Reward for Tutorial Creation](#reward-for-tutorial-creation)
 - [Artist of Text Art](#artist-of-text-art)
 
+
+## Full-node Running & Gatekeeper Running
+
+https://docs.google.com/spreadsheets/d/1JhTxQBJUME4MzVbepxNJ2cF4bMosSl3jg7Hi16N4oLY/edit?usp=sharing
+
 ## [8/1/2020 - 1000 Nodes Celebration Giveaway](https://twitter.com/Bibox365/status/1287928423411679232)
 
 | User | ETH Add | PHA Reward |
 |------|----------|-----------|
 | @jcgx1 | 0xc3eCfcBeF4CEFCFA61ad7B1B755aDCEd333bC5a0 | 20 | 
 | @PacoBits |  0x765F5D2c05cE18f3B77c91f796A1B42e5679935A | 20 | 
+
+
 
 ## Test and Claim
 | eth add                                    | PHA reward | passed at          |
@@ -336,9 +343,6 @@ Index:
 
 
 
-## Full-node Running & Gatekeeper Running
-
-https://docs.google.com/spreadsheets/d/1JhTxQBJUME4MzVbepxNJ2cF4bMosSl3jg7Hi16N4oLY/edit?usp=sharing
 
 ## Secret Oracle Game
 

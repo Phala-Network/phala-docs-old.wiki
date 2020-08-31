@@ -338,7 +338,7 @@ Index:
 
 ## Full-node Running & Gatekeeper Running
 
-Please refer to the [dashboard](https://poc2-dashboard.phala.network/#/) on-chain.
+https://docs.google.com/spreadsheets/d/1JhTxQBJUME4MzVbepxNJ2cF4bMosSl3jg7Hi16N4oLY/edit?usp=sharing
 
 ## Secret Oracle Game
 

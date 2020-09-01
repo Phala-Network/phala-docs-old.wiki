@@ -403,7 +403,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | MSI    | MS\-7976 |
 | LENOVO | 313A     |
 | MECHREVO   | B360\-N\(E\) |
-| Dell Inc\. | 08NPPY A00   |
+|LENOVO|20Q0A02MCD|
 
 
 
@@ -496,7 +496,9 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | ASUSTeK COMPUTER INC.                 | PRIME H310M-R R2.0     |
 | Asrock | E3C246D4U2-2T |
 | SY Technology Co\., Ltd\. |    SY\-H310M GAMING |
-
+| Dell Inc\. | 08NPPY A00   |
+|Dell Inc.|06FW8M|
+|LENOVO|LNVNB161216|
 
 ## Reference
 

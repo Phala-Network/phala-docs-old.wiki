@@ -403,7 +403,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | MSI    | MS\-7976 |
 | LENOVO | 313A     |
 | MECHREVO   | B360\-N\(E\) |
-|LENOVO|20Q0A02MCD|
+|LENOVO|THINK X390-20Q0A02MCD|
 
 
 

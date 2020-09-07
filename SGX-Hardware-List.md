@@ -501,6 +501,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |Dell Inc.|06FW8M|
 |Micro-Star International Co., Ltd.|MS-7B45|
 |GALAXY|B365M TIGER GENERAL Ver1.0|
+|ASUSTeK COMPUTER INC.|Z170-A|
 
 ## Reference
 

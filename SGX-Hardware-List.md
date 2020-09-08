@@ -502,6 +502,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |Micro-Star International Co., Ltd.|MS-7B45|
 |GALAXY|B365M TIGER GENERAL Ver1.0|
 |ASUSTeK COMPUTER INC.|Z170-A|
+|ASUSTeK COMPUTER INC.|TUF GAMING Z490-PLUS (WI-FI)|
 
 ## Reference
 

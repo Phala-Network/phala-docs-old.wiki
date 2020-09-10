@@ -5,6 +5,7 @@
     - [Submit Tutorials and Text Arts (Ended)](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
 - Prize Giving
+    - [🎁How to Claim](https://github.com/Phala-Network/phala-docs/wiki/How-to-Claim-Your-PHA-Reward)
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
     - [Records](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
 - Airdrop

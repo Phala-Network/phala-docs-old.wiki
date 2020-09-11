@@ -503,6 +503,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |GALAXY|B365M TIGER GENERAL Ver1.0|
 |ASUSTeK COMPUTER INC.|Z170-A|
 |ASUSTeK COMPUTER INC.|TUF GAMING Z490-PLUS (WI-FI)|
+|ASUSTeK COMPUTER INC.|ROG STRIX Z390-H GAMING|
 
 ## Reference
 

@@ -504,6 +504,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |ASUSTeK COMPUTER INC.|Z170-A|
 |ASUSTeK COMPUTER INC.|TUF GAMING Z490-PLUS (WI-FI)|
 |ASUSTeK COMPUTER INC.|ROG STRIX Z390-H GAMING|
+|Micro-Star International Co., Ltd.|Z390M-S01 (MS-7C24)|
 
 ## Reference
 

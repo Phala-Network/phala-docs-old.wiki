@@ -1,9 +1,7 @@
 - [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
-    - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/10-PHA-for-Everyone-%7C-Test-and-Claim) 
-    - [The Awakening of Nodes (Ended)](https://github.com/Phala-Network/phala-docs/wiki/The-Awakening-of-Nodes)
-    - [Secret Oracle Game (Ended)](https://github.com/Phala-Network/phala-docs/wiki/Secret-Oracle-Game)
-    - [Submit Tutorials and Text Arts (Ended)](https://github.com/Phala-Network/phala-docs/wiki/Submit-Tutorials-and-Text-Arts)
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
+- [PHA]
+    - [Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/10-PHA-for-Everyone-%7C-Test-and-Claim) 
 - Prize Giving
     - [🎁How to Claim](https://github.com/Phala-Network/phala-docs/wiki/How-to-Claim-Your-PHA-Reward)
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)

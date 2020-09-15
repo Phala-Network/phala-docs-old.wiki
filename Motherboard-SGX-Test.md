@@ -49,7 +49,7 @@ And here comes the idea: it would more efficient with more people attending inst
 
 ---
 
-# The Tutorial
+# Get Started
 
 ## Tech Support
 

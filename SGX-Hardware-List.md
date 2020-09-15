@@ -405,6 +405,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | MECHREVO   | B360\-N\(E\) |
 |LENOVO|XiaoXinPro-13IML 2019|
 |LENOVO|THINK X390-20Q0A02MCD|
+|ASUSTeK COMPUTER INC.|X542UQ|
 
 
 
@@ -505,6 +506,9 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |ASUSTeK COMPUTER INC.|TUF GAMING Z490-PLUS (WI-FI)|
 |ASUSTeK COMPUTER INC.|ROG STRIX Z390-H GAMING|
 |Micro-Star International Co., Ltd.|Z390M-S01 (MS-7C24)|
+|INTEL Corporation|SKYBAY|
+|ASUSTeK COMPUTER INC.|B360M-BASALT|
+|ASUSTeK COMPUTER INC.|B460M-KYLIN|
 
 ## Reference
 

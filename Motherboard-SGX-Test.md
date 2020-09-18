@@ -29,7 +29,7 @@ And here comes the idea: it would more efficient with more people attending inst
 
 ## Prize Giving
 
-* **100 PHA**  for each passed device
+* **30 PHA**  for each passed device
 
 ## Procedure:
 

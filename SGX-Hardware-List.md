@@ -217,6 +217,7 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 | Intel® Core™ i5\-1030G7 Processor      |
 | Intel® Core™ i5\-1030G4 Processor      |
 | Intel® Core™ i5\-10210Y Processor      |
+| Intel® Core™ i5-10600K Processor       |
 | Intel® Core™ i3\-9350KF Processor      |
 | Intel® Core™ i3\-9350K Processor       |
 | Intel® Core™ i3\-9320 Processor        |

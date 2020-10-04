@@ -15,3 +15,4 @@
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)
     - [Branding](https://github.com/Phala-Network/phala-docs/wiki/Branding)
+    - [Swag](https://github.com/Phala-Network/phala-docs/blob/master/press%20material/swag/swag%20tutorial.md)

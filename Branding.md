@@ -2,30 +2,20 @@
 
 [download original file](https://github.com/Phala-Network/phala-docs/tree/master/press%20material/logo)
 
-## #1 Phala Round
+## Logo
 
-![](https://imgur.com/nXqvDFC)
-![](https://imgur.com/hSTqZOC)
+### Round
 
-## #2 Phala Long
+<img src = "https://imgur.com/nXqvDFC.png"  width="20%"></img><img src = "https://imgur.com/hSTqZOC.png"  width="20%"></img>
 
+### Mark
 
-![](https://imgkr.cn-bj.ufileos.com/25615afd-d620-490c-93ec-54cf78b127c4.png)
+<img src = "https://imgur.com/6H0QDzs.png"  width="20%"></img><img src = "https://imgur.com/cKP7PkL.png"  width="20%"></img>
 
-## #3 Web3 Privacy
+### Short
 
+<img src = "https://imgur.com/ZSImp54.png"  width="20%"></img><img src = "https://imgur.com/e0njJWv.png"  width="20%"></img>
 
-  ![](https://imgkr.cn-bj.ufileos.com/0e09ed32-c56b-427c-80b8-1f593b03c733.png)
+### Long
 
-## #4 Application
-
-### T-shirt
-
-![](https://imgkr.cn-bj.ufileos.com/fbc20775-e93c-4245-90d3-8b40d5ae3420.png)
-
-### Internationalization
-
-![](https://imgkr.cn-bj.ufileos.com/dedf8c59-9e5b-4970-bef4-4abdcbcd09dd.png)
-
-![](https://imgkr.cn-bj.ufileos.com/b61c2128-386f-479e-9072-82d186e1e5a9.png)
-
+<img src = "https://imgur.com/RrxJFFg.png"  width="20%"></img><img src = "https://imgur.com/RrpZlEQ.png"  width="20%"></img>

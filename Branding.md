@@ -19,3 +19,7 @@
 ### Long
 
 <img src = "https://imgur.com/RrxJFFg.png"  width="20%"></img><img src = "https://imgur.com/RrpZlEQ.png"  width="20%"></img>
+
+## Swag
+
+TBC

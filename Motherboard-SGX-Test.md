@@ -182,4 +182,4 @@ Please send your screenshot and ETH address to
 - `@ylylenlen` in [Phala Telegram](https://t.me/phalanetwork)
 - `Antony | Phala#2727` in [Phala Discord](https://discord.gg/FUtZzYH)
 
-Once we identified your device a new type that passed the test, you will receive `100 PHA`. ;)
+Once we identified your device a new type that passed the test, you will receive `30 PHA`. ;)

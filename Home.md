@@ -1,6 +1,6 @@
 Welcome to the official Phala Network wiki!
 
-### Dev wiki
+### Dev and Node Tutorials
 
 <https://wiki.phala.network/>
 

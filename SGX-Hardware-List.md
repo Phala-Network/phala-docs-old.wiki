@@ -407,8 +407,8 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |LENOVO|XiaoXinPro-13IML 2019|
 |LENOVO|THINK X390-20Q0A02MCD|
 |ASUSTeK COMPUTER INC.|X542UQ|
-
-
+| Dell Inc. | OptiPlex 7070 |
+| LENOVO | ThinkPad S5 | 
 
 
 ## III. Motherboard
@@ -510,6 +510,16 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 |INTEL Corporation|SKYBAY|
 |ASUSTeK COMPUTER INC.|B360M-BASALT|
 |ASUSTeK COMPUTER INC.|B460M-KYLIN|
+| Micro-Star International Co., Ltd. |   MPG B460I GAMING EDGE WIFI (MS-7C86) |
+| Gigabyte Technology Co., Ltd.      |  H310M D2VX SI 2.0                    |
+| ASUSTeK COMPUTER INC.              |  PRIME B250M-A                        |
+| Micro-Star International Co., Ltd. |  B460M BOMBER (MS-7C88)               |
+| ASUSTeK                            |  B460M-N                              |
+| ASUSTeK                            |  PRIME Z270-P                         |
+| Colorful Technology And Development Co.,LTD |  iCafe B365M-E PRO V20 |
+| MACHENIKE                                   |  F117-F                |
+| Colorful                                    |  H410M-T PRO           |
+| Gigabyte                                    |  Z370 HD3-CF           |
 
 ## Reference
 

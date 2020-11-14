@@ -1,8 +1,8 @@
 - [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
-    - [🎁Test and Claim](https://github.com/Phala-Network/phala-docs/wiki/10-PHA-for-Everyone-%7C-Test-and-Claim) 
+    - [Beginner Guide](https://github.com/Phala-Network/phala-docs/wiki/10-PHA-for-Everyone-%7C-Test-and-Claim) 
 - Prize Giving
-    - [🎁Reward Claim Tutorial](https://github.com/Phala-Network/phala-docs/wiki/How-to-Claim-Your-PHA-Reward)
+    - [Reward Claim Tutorial](https://github.com/Phala-Network/phala-docs/wiki/How-to-Claim-Your-PHA-Reward)
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
     - [Records](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)
 - Airdrop
@@ -10,7 +10,7 @@
     - Wave II: Polkadot Parachain Auction
     - Wave III: TBC
 - Bounty
-    - [🎁SGX Test](https://github.com/Phala-Network/phala-docs/wiki/Motherboard-SGX-Test)
+    - [SGX Test](https://github.com/Phala-Network/phala-docs/wiki/Motherboard-SGX-Test)
 - [Web3 Analytics](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)

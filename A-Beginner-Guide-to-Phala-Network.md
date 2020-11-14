@@ -1,7 +1,3 @@
-### `ON-GOING`
-
-Each participant will receive 10 PHA if he follows the tutorial below to test the testnet Rorschach functions. 
-
 ## Creating Account of Rorschach
   
 1. Click `Account` → `Add Account`

@@ -1,6 +1,6 @@
 - [Testnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Phala-Testnet)
     - [Testnet FAQ](https://github.com/Phala-Network/phala-docs/wiki/Testnet-FAQ)
-    - [Beginner Guide](https://github.com/Phala-Network/phala-docs/wiki/10-PHA-for-Everyone-%7C-Test-and-Claim) 
+    - [Beginner Guide](https://github.com/Phala-Network/phala-docs/wiki/A-Beginner-Guide-to-Phala-Network) 
 - Prize Giving
     - [Reward Claim Tutorial](https://github.com/Phala-Network/phala-docs/wiki/How-to-Claim-Your-PHA-Reward)
     - [Tesnet Rorschach](https://github.com/Phala-Network/phala-docs/wiki/Prize-Giving)

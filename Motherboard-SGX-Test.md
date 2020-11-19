@@ -114,13 +114,12 @@ Cluster size: 8192 bytes
 
 ## #2 BIOS Setting
 
-1. Restart your computer, quickly press the key to enter BIOS you’ve checked, until it enters a black or blue page;
-2. Move your cursor with `↑` `↓` `←` `→` and confirm with Enter;
-3. Find `Security` → `Secure Boot` → `Disabled` (turn it off);
-4. Find `Boot` → `Boot Mode` → `UEFI` → `Abled` (turn it on);
-5. Find `Boot Priority` → `Linpus Lite` (or any other name that is different from Windows);
-6. Press `F10` to save;
-7. Wait for it to start up as normal. Then restart your computer. It should be able to enter the Ubuntu system.
+1. Restart your computer, quickly press the key to enter BIOS;
+2. Go to `Security` → `Secure Boot` → `Disabled`; go to `SGX` → `Enabled` or `Software Controlled`.
+3. Go to `Boot` → `Boot Mode` → `UEFI` → `Abled` (turn it on);
+4. Find `Boot Priority` → `Linpus Lite` (or any other name that is different from Windows);
+5. Press `F10` to save;
+6. Wait for it to start up as normal. Then restart your computer. It should be able to enter the Ubuntu system.
 
 ## #3 Install Ubuntu (which will erase your disk)
 

@@ -13,6 +13,18 @@ This is an SGX hardware list verified and collected by [Phala SGX testing bounty
 [Full list in Google Sheet](https://drive.google.com/file/d/15XRgRMyfslwbcvDfRkjWhyg9Y4Hcxe0Z/view?usp=sharing)
 | Model                                  |
 |----------------------------------------|
+Intel® Xeon® Processor E3-1280 v6
+Intel® Xeon® Processor E3-1280 v5
+Intel® Xeon® Processor E3-1270 v6
+Intel® Xeon® Processor E3-1270 v5
+Intel® Xeon® Processor E3-1260L v5
+Intel® Xeon® Processor E3-1240L v5
+Intel® Xeon® Processor E3-1240 v6
+Intel® Xeon® Processor E3-1240 v5
+Intel® Xeon® Processor E3-1230 v6
+Intel® Xeon® Processor E3-1230 v5
+Intel® Xeon® Processor E3-1220 v6
+Intel® Xeon® Processor E3-1220 v5
 | Intel® Celeron® Processor N4120        |
 | Intel® Celeron® Processor N4020        |
 | Intel® Celeron® Processor J4125        |

@@ -1,3 +1,5 @@
+> NOTE: as the version of SGX driver could upgrade with technical improvements by Intel, the list only refer to a list of types that MAY support SGX. It will also depend on several factors (mainboard manufacturers, BIOS version, etc.) to fully enable your SGX function. 
+
 This is an SGX hardware list verified and collected by [Phala SGX testing bounty](https://forum.phala.network/t/topic/27/9). After passing the test, you will receive 100 PHA for each motherboard or device, and they will be listed here.
 
 [![](https://img.shields.io/badge/Join-Telegram-blue)](https://t.me/phalanetwork) [![](https://img.shields.io/badge/Join-Discord-green)](https://discord.gg/zzhfUjU) [![](https://img.shields.io/twitter/follow/PhalaNetwork?label=Follow&style=social)](https://twitter.com/PhalaNetwork) 

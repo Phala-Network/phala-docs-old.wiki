@@ -16,8 +16,8 @@ sysops@phala.network
 
 ### RESPOND AND REWARD DISTRIBUTION
 
-| Bug Description | Bug Level |  Contributor | Reward | Distribution | 
-|---|---|---|----|---|
-|   | Low | Craig#3012 | 50 PHA | CCTip 
+| Bug Description | Bug Level |  Contributor | Reward | Distribution | Date 
+|---|---|---|----|---|---|
+|   | Low | Craig#3012 | 50 PHA | CCTip | Dec-28-2020
 |   | Medium | A张扬 | ??? PHA | TBC
-|   | Medium | @ljn | 555 PHA | CCTip
+|   | Medium | @ljn | 555 PHA | CCTip | Dec-28-2020

@@ -11,7 +11,7 @@
     - Wave III: TBC
 - Bounty
     - [SGX Test](https://github.com/Phala-Network/phala-docs/wiki/Motherboard-SGX-Test)
-    - [Bug Bounty]
+    - Bug Bounty
 - [Web3 Analytics](https://medium.com/phala-network/w3a-the-cutting-edge-of-polkadot-empowered-privacy-protection-1cf641d96fbc)
 - Reference
     - [SGX-abled Hardware List](https://github.com/Phala-Network/phala-docs/wiki/SGX-Hardware-List)

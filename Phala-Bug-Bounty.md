@@ -16,8 +16,8 @@ sysops@phala.network
 
 ### RESPOND AND REWARD DISTRIBUTION
 
-| Bug Description | Bug Level |  Contributor | Reward |
-|---|---|---|----|
-|   | Low | Craig#3012 | 50 PHA |
-|   | Medium | A张扬 | ??? PHA |
-|   | Medium | @ljn | 555 PHA |
+| Bug Description | Bug Level |  Contributor | Reward | Distribution | 
+|---|---|---|----|---|
+|   | Low | Craig#3012 | 50 PHA | CCTip 
+|   | Medium | A张扬 | ??? PHA | TBC
+|   | Medium | @ljn | 555 PHA | CCTip

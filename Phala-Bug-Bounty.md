@@ -19,5 +19,5 @@ sysops@phala.network
 | Bug Description | Bug Level |  Contributor | Reward |
 |---|---|---|----|
 |   | Low | Craig#3012 | 50 PHA |
-|   | Low | A张扬 | 50 PHA |
-|   | Low | @ljn | 50 PHA |
+|   | Medium | A张扬 | ??? PHA |
+|   | Medium | @ljn | 555 PHA |
